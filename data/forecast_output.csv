@@ -1,0 +1,2017 @@
+timestamp,site_id,node_id,predicted_count,predicted_min,predicted_max
+2024-12-31 00:00:00,Somnath,Main Gate,66,0,342
+2024-12-31 01:00:00,Somnath,Main Gate,23,0,305
+2024-12-31 02:00:00,Somnath,Main Gate,12,0,286
+2024-12-31 03:00:00,Somnath,Main Gate,29,0,308
+2024-12-31 04:00:00,Somnath,Main Gate,80,0,349
+2024-12-31 05:00:00,Somnath,Main Gate,171,0,475
+2024-12-31 06:00:00,Somnath,Main Gate,296,19,593
+2024-12-31 07:00:00,Somnath,Main Gate,441,169,732
+2024-12-31 08:00:00,Somnath,Main Gate,586,312,877
+2024-12-31 09:00:00,Somnath,Main Gate,708,412,988
+2024-12-31 10:00:00,Somnath,Main Gate,779,487,1071
+2024-12-31 11:00:00,Somnath,Main Gate,773,502,1047
+2024-12-31 12:00:00,Somnath,Main Gate,685,394,964
+2024-12-31 13:00:00,Somnath,Main Gate,553,273,840
+2024-12-31 14:00:00,Somnath,Main Gate,446,164,722
+2024-12-31 15:00:00,Somnath,Main Gate,430,143,717
+2024-12-31 16:00:00,Somnath,Main Gate,524,227,815
+2024-12-31 17:00:00,Somnath,Main Gate,681,397,977
+2024-12-31 18:00:00,Somnath,Main Gate,808,528,1119
+2024-12-31 19:00:00,Somnath,Main Gate,827,542,1111
+2024-12-31 20:00:00,Somnath,Main Gate,718,431,1011
+2024-12-31 21:00:00,Somnath,Main Gate,525,252,807
+2024-12-31 22:00:00,Somnath,Main Gate,321,46,607
+2024-12-31 23:00:00,Somnath,Main Gate,164,0,447
+2025-01-01 00:00:00,Somnath,Main Gate,70,0,361
+2025-01-01 01:00:00,Somnath,Main Gate,26,0,288
+2025-01-01 02:00:00,Somnath,Main Gate,15,0,291
+2025-01-01 03:00:00,Somnath,Main Gate,31,0,320
+2025-01-01 04:00:00,Somnath,Main Gate,81,0,364
+2025-01-01 05:00:00,Somnath,Main Gate,171,0,457
+2025-01-01 06:00:00,Somnath,Main Gate,294,0,586
+2025-01-01 07:00:00,Somnath,Main Gate,437,160,728
+2025-01-01 08:00:00,Somnath,Main Gate,581,301,851
+2025-01-01 09:00:00,Somnath,Main Gate,702,417,999
+2025-01-01 10:00:00,Somnath,Main Gate,772,486,1064
+2025-01-01 11:00:00,Somnath,Main Gate,764,480,1056
+2025-01-01 12:00:00,Somnath,Main Gate,675,372,949
+2025-01-01 13:00:00,Somnath,Main Gate,542,279,845
+2025-01-01 14:00:00,Somnath,Main Gate,434,138,707
+2025-01-01 15:00:00,Somnath,Main Gate,417,133,683
+2025-01-01 16:00:00,Somnath,Main Gate,511,241,814
+2025-01-01 17:00:00,Somnath,Main Gate,667,380,953
+2025-01-01 18:00:00,Somnath,Main Gate,794,499,1052
+2025-01-01 19:00:00,Somnath,Main Gate,813,538,1092
+2025-01-01 20:00:00,Somnath,Main Gate,703,431,1004
+2025-01-01 21:00:00,Somnath,Main Gate,510,246,799
+2025-01-01 22:00:00,Somnath,Main Gate,307,29,593
+2025-01-01 23:00:00,Somnath,Main Gate,150,0,419
+2025-01-02 00:00:00,Somnath,Main Gate,57,0,337
+2025-01-02 01:00:00,Somnath,Main Gate,14,0,302
+2025-01-02 02:00:00,Somnath,Main Gate,2,0,277
+2025-01-02 03:00:00,Somnath,Main Gate,19,0,286
+2025-01-02 04:00:00,Somnath,Main Gate,70,0,366
+2025-01-02 05:00:00,Somnath,Main Gate,161,0,431
+2025-01-02 06:00:00,Somnath,Main Gate,285,2,558
+2025-01-02 07:00:00,Somnath,Main Gate,429,154,718
+2025-01-02 08:00:00,Somnath,Main Gate,573,286,848
+2025-01-02 09:00:00,Somnath,Main Gate,695,415,977
+2025-01-02 10:00:00,Somnath,Main Gate,765,488,1031
+2025-01-02 11:00:00,Somnath,Main Gate,757,482,1016
+2025-01-02 12:00:00,Somnath,Main Gate,669,395,970
+2025-01-02 13:00:00,Somnath,Main Gate,536,240,823
+2025-01-02 14:00:00,Somnath,Main Gate,428,127,709
+2025-01-02 15:00:00,Somnath,Main Gate,412,121,698
+2025-01-02 16:00:00,Somnath,Main Gate,506,239,787
+2025-01-02 17:00:00,Somnath,Main Gate,662,378,953
+2025-01-02 18:00:00,Somnath,Main Gate,789,520,1084
+2025-01-02 19:00:00,Somnath,Main Gate,808,521,1073
+2025-01-02 20:00:00,Somnath,Main Gate,699,413,987
+2025-01-02 21:00:00,Somnath,Main Gate,506,211,761
+2025-01-02 22:00:00,Somnath,Main Gate,303,34,589
+2025-01-02 23:00:00,Somnath,Main Gate,146,0,441
+2025-01-03 00:00:00,Somnath,Main Gate,54,0,335
+2025-01-03 01:00:00,Somnath,Main Gate,11,0,294
+2025-01-03 02:00:00,Somnath,Main Gate,1,0,284
+2025-01-03 03:00:00,Somnath,Main Gate,19,0,312
+2025-01-03 04:00:00,Somnath,Main Gate,72,0,351
+2025-01-03 05:00:00,Somnath,Main Gate,164,0,440
+2025-01-03 06:00:00,Somnath,Main Gate,291,26,565
+2025-01-03 07:00:00,Somnath,Main Gate,437,147,709
+2025-01-03 08:00:00,Somnath,Main Gate,584,333,886
+2025-01-03 09:00:00,Somnath,Main Gate,709,438,984
+2025-01-03 10:00:00,Somnath,Main Gate,783,498,1060
+2025-01-03 11:00:00,Somnath,Main Gate,780,506,1073
+2025-01-03 12:00:00,Somnath,Main Gate,696,395,949
+2025-01-03 13:00:00,Somnath,Main Gate,568,302,871
+2025-01-03 14:00:00,Somnath,Main Gate,466,194,761
+2025-01-03 15:00:00,Somnath,Main Gate,456,187,731
+2025-01-03 16:00:00,Somnath,Main Gate,556,269,845
+2025-01-03 17:00:00,Somnath,Main Gate,719,443,999
+2025-01-03 18:00:00,Somnath,Main Gate,853,552,1130
+2025-01-03 19:00:00,Somnath,Main Gate,880,590,1161
+2025-01-03 20:00:00,Somnath,Main Gate,779,492,1055
+2025-01-03 21:00:00,Somnath,Main Gate,594,301,889
+2025-01-03 22:00:00,Somnath,Main Gate,399,100,683
+2025-01-03 23:00:00,Somnath,Main Gate,251,0,531
+2025-01-04 00:00:00,Somnath,Main Gate,167,0,447
+2025-01-04 01:00:00,Somnath,Main Gate,133,0,413
+2025-01-04 02:00:00,Somnath,Main Gate,131,0,419
+2025-01-04 03:00:00,Somnath,Main Gate,157,0,445
+2025-01-04 04:00:00,Somnath,Main Gate,218,0,497
+2025-01-04 05:00:00,Somnath,Main Gate,318,28,595
+2025-01-04 06:00:00,Somnath,Main Gate,452,186,738
+2025-01-04 07:00:00,Somnath,Main Gate,605,306,899
+2025-01-04 08:00:00,Somnath,Main Gate,759,478,1038
+2025-01-04 09:00:00,Somnath,Main Gate,890,606,1156
+2025-01-04 10:00:00,Somnath,Main Gate,969,689,1268
+2025-01-04 11:00:00,Somnath,Main Gate,970,694,1237
+2025-01-04 12:00:00,Somnath,Main Gate,890,603,1170
+2025-01-04 13:00:00,Somnath,Main Gate,765,464,1043
+2025-01-04 14:00:00,Somnath,Main Gate,664,381,956
+2025-01-04 15:00:00,Somnath,Main Gate,655,364,932
+2025-01-04 16:00:00,Somnath,Main Gate,755,451,1056
+2025-01-04 17:00:00,Somnath,Main Gate,917,621,1211
+2025-01-04 18:00:00,Somnath,Main Gate,1049,769,1328
+2025-01-04 19:00:00,Somnath,Main Gate,1072,794,1349
+2025-01-04 20:00:00,Somnath,Main Gate,967,691,1247
+2025-01-04 21:00:00,Somnath,Main Gate,776,478,1042
+2025-01-04 22:00:00,Somnath,Main Gate,575,297,868
+2025-01-04 23:00:00,Somnath,Main Gate,419,135,704
+2025-01-05 00:00:00,Somnath,Main Gate,326,54,633
+2025-01-05 01:00:00,Somnath,Main Gate,282,0,549
+2025-01-05 02:00:00,Somnath,Main Gate,270,0,557
+2025-01-05 03:00:00,Somnath,Main Gate,285,0,553
+2025-01-05 04:00:00,Somnath,Main Gate,333,53,624
+2025-01-05 05:00:00,Somnath,Main Gate,420,139,695
+2025-01-05 06:00:00,Somnath,Main Gate,540,258,825
+2025-01-05 07:00:00,Somnath,Main Gate,678,406,946
+2025-01-05 08:00:00,Somnath,Main Gate,817,542,1092
+2025-01-05 09:00:00,Somnath,Main Gate,932,636,1227
+2025-01-05 10:00:00,Somnath,Main Gate,995,722,1251
+2025-01-05 11:00:00,Somnath,Main Gate,980,706,1257
+2025-01-05 12:00:00,Somnath,Main Gate,884,597,1169
+2025-01-05 13:00:00,Somnath,Main Gate,743,465,1012
+2025-01-05 14:00:00,Somnath,Main Gate,626,352,910
+2025-01-05 15:00:00,Somnath,Main Gate,601,324,879
+2025-01-05 16:00:00,Somnath,Main Gate,685,412,975
+2025-01-05 17:00:00,Somnath,Main Gate,832,536,1128
+2025-01-05 18:00:00,Somnath,Main Gate,949,690,1229
+2025-01-05 19:00:00,Somnath,Main Gate,958,676,1248
+2025-01-05 20:00:00,Somnath,Main Gate,839,552,1131
+2025-01-05 21:00:00,Somnath,Main Gate,635,346,907
+2025-01-05 22:00:00,Somnath,Main Gate,422,136,708
+2025-01-05 23:00:00,Somnath,Main Gate,255,0,536
+2025-01-06 00:00:00,Somnath,Main Gate,153,0,429
+2025-01-06 01:00:00,Somnath,Main Gate,100,0,378
+2025-01-06 02:00:00,Somnath,Main Gate,79,0,365
+2025-01-06 03:00:00,Somnath,Main Gate,87,0,348
+2025-01-06 04:00:00,Somnath,Main Gate,130,0,399
+2025-01-06 05:00:00,Somnath,Main Gate,212,0,490
+2025-01-06 06:00:00,Somnath,Main Gate,328,42,601
+2025-01-06 07:00:00,Somnath,Main Gate,464,185,752
+2025-01-06 08:00:00,Somnath,Main Gate,602,314,903
+2025-01-06 09:00:00,Somnath,Main Gate,717,442,995
+2025-01-06 10:00:00,Somnath,Main Gate,782,496,1039
+2025-01-06 11:00:00,Somnath,Main Gate,769,481,1039
+2025-01-06 12:00:00,Somnath,Main Gate,676,379,950
+2025-01-06 13:00:00,Somnath,Main Gate,538,268,816
+2025-01-06 14:00:00,Somnath,Main Gate,427,164,722
+2025-01-06 15:00:00,Somnath,Main Gate,407,118,702
+2025-01-06 16:00:00,Somnath,Main Gate,498,186,788
+2025-01-06 17:00:00,Somnath,Main Gate,652,376,911
+2025-01-06 18:00:00,Somnath,Main Gate,777,498,1038
+2025-01-06 19:00:00,Somnath,Main Gate,794,514,1090
+2025-01-06 20:00:00,Somnath,Main Gate,684,382,941
+2025-01-06 21:00:00,Somnath,Main Gate,490,213,763
+2025-01-06 22:00:00,Somnath,Main Gate,286,10,557
+2025-01-06 23:00:00,Somnath,Main Gate,129,0,420
+2024-12-31 00:00:00,Somnath,North Gate,12,0,67
+2024-12-31 01:00:00,Somnath,North Gate,3,0,62
+2024-12-31 02:00:00,Somnath,North Gate,1,0,56
+2024-12-31 03:00:00,Somnath,North Gate,5,0,58
+2024-12-31 04:00:00,Somnath,North Gate,15,0,73
+2024-12-31 05:00:00,Somnath,North Gate,33,0,94
+2024-12-31 06:00:00,Somnath,North Gate,58,0,118
+2024-12-31 07:00:00,Somnath,North Gate,87,32,143
+2024-12-31 08:00:00,Somnath,North Gate,116,62,173
+2024-12-31 09:00:00,Somnath,North Gate,140,84,197
+2024-12-31 10:00:00,Somnath,North Gate,154,98,213
+2024-12-31 11:00:00,Somnath,North Gate,153,97,209
+2024-12-31 12:00:00,Somnath,North Gate,136,79,190
+2024-12-31 13:00:00,Somnath,North Gate,109,52,168
+2024-12-31 14:00:00,Somnath,North Gate,88,29,149
+2024-12-31 15:00:00,Somnath,North Gate,85,26,139
+2024-12-31 16:00:00,Somnath,North Gate,103,49,165
+2024-12-31 17:00:00,Somnath,North Gate,135,77,191
+2024-12-31 18:00:00,Somnath,North Gate,160,105,216
+2024-12-31 19:00:00,Somnath,North Gate,164,110,220
+2024-12-31 20:00:00,Somnath,North Gate,143,86,197
+2024-12-31 21:00:00,Somnath,North Gate,104,45,159
+2024-12-31 22:00:00,Somnath,North Gate,63,1,115
+2024-12-31 23:00:00,Somnath,North Gate,31,0,89
+2025-01-01 00:00:00,Somnath,North Gate,13,0,71
+2025-01-01 01:00:00,Somnath,North Gate,4,0,57
+2025-01-01 02:00:00,Somnath,North Gate,2,0,63
+2025-01-01 03:00:00,Somnath,North Gate,5,0,65
+2025-01-01 04:00:00,Somnath,North Gate,15,0,71
+2025-01-01 05:00:00,Somnath,North Gate,33,0,91
+2025-01-01 06:00:00,Somnath,North Gate,58,0,115
+2025-01-01 07:00:00,Somnath,North Gate,87,28,144
+2025-01-01 08:00:00,Somnath,North Gate,115,59,172
+2025-01-01 09:00:00,Somnath,North Gate,139,83,193
+2025-01-01 10:00:00,Somnath,North Gate,153,94,209
+2025-01-01 11:00:00,Somnath,North Gate,151,96,211
+2025-01-01 12:00:00,Somnath,North Gate,134,74,188
+2025-01-01 13:00:00,Somnath,North Gate,107,50,165
+2025-01-01 14:00:00,Somnath,North Gate,86,32,143
+2025-01-01 15:00:00,Somnath,North Gate,82,23,141
+2025-01-01 16:00:00,Somnath,North Gate,101,45,159
+2025-01-01 17:00:00,Somnath,North Gate,132,72,187
+2025-01-01 18:00:00,Somnath,North Gate,157,102,219
+2025-01-01 19:00:00,Somnath,North Gate,161,105,219
+2025-01-01 20:00:00,Somnath,North Gate,140,81,197
+2025-01-01 21:00:00,Somnath,North Gate,101,45,158
+2025-01-01 22:00:00,Somnath,North Gate,60,6,118
+2025-01-01 23:00:00,Somnath,North Gate,29,0,89
+2025-01-02 00:00:00,Somnath,North Gate,10,0,59
+2025-01-02 01:00:00,Somnath,North Gate,1,0,64
+2025-01-02 02:00:00,Somnath,North Gate,0,0,55
+2025-01-02 03:00:00,Somnath,North Gate,3,0,57
+2025-01-02 04:00:00,Somnath,North Gate,13,0,68
+2025-01-02 05:00:00,Somnath,North Gate,31,0,87
+2025-01-02 06:00:00,Somnath,North Gate,56,0,111
+2025-01-02 07:00:00,Somnath,North Gate,84,17,142
+2025-01-02 08:00:00,Somnath,North Gate,113,58,169
+2025-01-02 09:00:00,Somnath,North Gate,137,81,190
+2025-01-02 10:00:00,Somnath,North Gate,151,94,208
+2025-01-02 11:00:00,Somnath,North Gate,149,94,204
+2025-01-02 12:00:00,Somnath,North Gate,132,75,189
+2025-01-02 13:00:00,Somnath,North Gate,106,45,166
+2025-01-02 14:00:00,Somnath,North Gate,84,30,139
+2025-01-02 15:00:00,Somnath,North Gate,81,27,136
+2025-01-02 16:00:00,Somnath,North Gate,99,38,153
+2025-01-02 17:00:00,Somnath,North Gate,130,76,187
+2025-01-02 18:00:00,Somnath,North Gate,156,98,213
+2025-01-02 19:00:00,Somnath,North Gate,160,107,221
+2025-01-02 20:00:00,Somnath,North Gate,138,83,195
+2025-01-02 21:00:00,Somnath,North Gate,100,46,151
+2025-01-02 22:00:00,Somnath,North Gate,59,0,114
+2025-01-02 23:00:00,Somnath,North Gate,28,0,82
+2025-01-03 00:00:00,Somnath,North Gate,9,0,65
+2025-01-03 01:00:00,Somnath,North Gate,1,0,58
+2025-01-03 02:00:00,Somnath,North Gate,0,0,54
+2025-01-03 03:00:00,Somnath,North Gate,2,0,60
+2025-01-03 04:00:00,Somnath,North Gate,13,0,71
+2025-01-03 05:00:00,Somnath,North Gate,31,0,87
+2025-01-03 06:00:00,Somnath,North Gate,57,2,115
+2025-01-03 07:00:00,Somnath,North Gate,86,29,145
+2025-01-03 08:00:00,Somnath,North Gate,115,61,177
+2025-01-03 09:00:00,Somnath,North Gate,140,80,198
+2025-01-03 10:00:00,Somnath,North Gate,155,99,210
+2025-01-03 11:00:00,Somnath,North Gate,154,95,209
+2025-01-03 12:00:00,Somnath,North Gate,137,81,194
+2025-01-03 13:00:00,Somnath,North Gate,112,59,170
+2025-01-03 14:00:00,Somnath,North Gate,92,33,148
+2025-01-03 15:00:00,Somnath,North Gate,90,35,145
+2025-01-03 16:00:00,Somnath,North Gate,109,52,168
+2025-01-03 17:00:00,Somnath,North Gate,142,83,197
+2025-01-03 18:00:00,Somnath,North Gate,169,112,224
+2025-01-03 19:00:00,Somnath,North Gate,175,117,230
+2025-01-03 20:00:00,Somnath,North Gate,155,98,211
+2025-01-03 21:00:00,Somnath,North Gate,118,59,176
+2025-01-03 22:00:00,Somnath,North Gate,78,24,133
+2025-01-03 23:00:00,Somnath,North Gate,49,0,109
+2025-01-04 00:00:00,Somnath,North Gate,32,0,88
+2025-01-04 01:00:00,Somnath,North Gate,25,0,82
+2025-01-04 02:00:00,Somnath,North Gate,25,0,85
+2025-01-04 03:00:00,Somnath,North Gate,30,0,89
+2025-01-04 04:00:00,Somnath,North Gate,42,0,100
+2025-01-04 05:00:00,Somnath,North Gate,62,3,118
+2025-01-04 06:00:00,Somnath,North Gate,89,32,147
+2025-01-04 07:00:00,Somnath,North Gate,120,63,177
+2025-01-04 08:00:00,Somnath,North Gate,151,93,210
+2025-01-04 09:00:00,Somnath,North Gate,176,116,234
+2025-01-04 10:00:00,Somnath,North Gate,192,133,250
+2025-01-04 11:00:00,Somnath,North Gate,192,131,251
+2025-01-04 12:00:00,Somnath,North Gate,177,120,231
+2025-01-04 13:00:00,Somnath,North Gate,152,96,214
+2025-01-04 14:00:00,Somnath,North Gate,132,79,188
+2025-01-04 15:00:00,Somnath,North Gate,130,74,189
+2025-01-04 16:00:00,Somnath,North Gate,150,93,208
+2025-01-04 17:00:00,Somnath,North Gate,182,126,240
+2025-01-04 18:00:00,Somnath,North Gate,208,152,267
+2025-01-04 19:00:00,Somnath,North Gate,213,154,270
+2025-01-04 20:00:00,Somnath,North Gate,192,136,251
+2025-01-04 21:00:00,Somnath,North Gate,154,98,212
+2025-01-04 22:00:00,Somnath,North Gate,114,55,175
+2025-01-04 23:00:00,Somnath,North Gate,82,26,137
+2025-01-05 00:00:00,Somnath,North Gate,64,9,124
+2025-01-05 01:00:00,Somnath,North Gate,55,0,111
+2025-01-05 02:00:00,Somnath,North Gate,53,0,108
+2025-01-05 03:00:00,Somnath,North Gate,56,0,107
+2025-01-05 04:00:00,Somnath,North Gate,65,10,121
+2025-01-05 05:00:00,Somnath,North Gate,83,28,139
+2025-01-05 06:00:00,Somnath,North Gate,107,47,162
+2025-01-05 07:00:00,Somnath,North Gate,135,82,192
+2025-01-05 08:00:00,Somnath,North Gate,162,109,218
+2025-01-05 09:00:00,Somnath,North Gate,185,130,241
+2025-01-05 10:00:00,Somnath,North Gate,197,140,258
+2025-01-05 11:00:00,Somnath,North Gate,194,134,250
+2025-01-05 12:00:00,Somnath,North Gate,175,113,230
+2025-01-05 13:00:00,Somnath,North Gate,147,89,207
+2025-01-05 14:00:00,Somnath,North Gate,124,70,185
+2025-01-05 15:00:00,Somnath,North Gate,119,61,180
+2025-01-05 16:00:00,Somnath,North Gate,135,79,194
+2025-01-05 17:00:00,Somnath,North Gate,165,106,216
+2025-01-05 18:00:00,Somnath,North Gate,188,129,248
+2025-01-05 19:00:00,Somnath,North Gate,190,129,246
+2025-01-05 20:00:00,Somnath,North Gate,167,113,223
+2025-01-05 21:00:00,Somnath,North Gate,126,71,180
+2025-01-05 22:00:00,Somnath,North Gate,83,21,139
+2025-01-05 23:00:00,Somnath,North Gate,50,0,108
+2025-01-06 00:00:00,Somnath,North Gate,29,0,86
+2025-01-06 01:00:00,Somnath,North Gate,19,0,77
+2025-01-06 02:00:00,Somnath,North Gate,15,0,71
+2025-01-06 03:00:00,Somnath,North Gate,16,0,76
+2025-01-06 04:00:00,Somnath,North Gate,24,0,79
+2025-01-06 05:00:00,Somnath,North Gate,41,0,94
+2025-01-06 06:00:00,Somnath,North Gate,64,5,121
+2025-01-06 07:00:00,Somnath,North Gate,92,35,151
+2025-01-06 08:00:00,Somnath,North Gate,119,65,176
+2025-01-06 09:00:00,Somnath,North Gate,142,84,202
+2025-01-06 10:00:00,Somnath,North Gate,154,101,210
+2025-01-06 11:00:00,Somnath,North Gate,152,94,209
+2025-01-06 12:00:00,Somnath,North Gate,133,76,189
+2025-01-06 13:00:00,Somnath,North Gate,106,47,168
+2025-01-06 14:00:00,Somnath,North Gate,84,27,141
+2025-01-06 15:00:00,Somnath,North Gate,80,25,132
+2025-01-06 16:00:00,Somnath,North Gate,98,46,155
+2025-01-06 17:00:00,Somnath,North Gate,128,74,186
+2025-01-06 18:00:00,Somnath,North Gate,154,97,211
+2025-01-06 19:00:00,Somnath,North Gate,157,101,222
+2025-01-06 20:00:00,Somnath,North Gate,136,77,194
+2025-01-06 21:00:00,Somnath,North Gate,97,40,154
+2025-01-06 22:00:00,Somnath,North Gate,56,0,109
+2025-01-06 23:00:00,Somnath,North Gate,24,0,83
+2024-12-31 00:00:00,Somnath,Parking Lot A,13,0,65
+2024-12-31 01:00:00,Somnath,Parking Lot A,5,0,60
+2024-12-31 02:00:00,Somnath,Parking Lot A,3,0,52
+2024-12-31 03:00:00,Somnath,Parking Lot A,6,0,60
+2024-12-31 04:00:00,Somnath,Parking Lot A,16,0,71
+2024-12-31 05:00:00,Somnath,Parking Lot A,34,0,92
+2024-12-31 06:00:00,Somnath,Parking Lot A,59,2,118
+2024-12-31 07:00:00,Somnath,Parking Lot A,89,33,149
+2024-12-31 08:00:00,Somnath,Parking Lot A,118,62,175
+2024-12-31 09:00:00,Somnath,Parking Lot A,142,89,198
+2024-12-31 10:00:00,Somnath,Parking Lot A,156,99,209
+2024-12-31 11:00:00,Somnath,Parking Lot A,154,96,209
+2024-12-31 12:00:00,Somnath,Parking Lot A,137,81,194
+2024-12-31 13:00:00,Somnath,Parking Lot A,111,50,168
+2024-12-31 14:00:00,Somnath,Parking Lot A,90,34,145
+2024-12-31 15:00:00,Somnath,Parking Lot A,86,30,144
+2024-12-31 16:00:00,Somnath,Parking Lot A,105,53,158
+2024-12-31 17:00:00,Somnath,Parking Lot A,136,79,194
+2024-12-31 18:00:00,Somnath,Parking Lot A,162,102,217
+2024-12-31 19:00:00,Somnath,Parking Lot A,166,108,226
+2024-12-31 20:00:00,Somnath,Parking Lot A,144,88,202
+2024-12-31 21:00:00,Somnath,Parking Lot A,105,48,162
+2024-12-31 22:00:00,Somnath,Parking Lot A,64,10,117
+2024-12-31 23:00:00,Somnath,Parking Lot A,33,0,88
+2025-01-01 00:00:00,Somnath,Parking Lot A,14,0,72
+2025-01-01 01:00:00,Somnath,Parking Lot A,6,0,63
+2025-01-01 02:00:00,Somnath,Parking Lot A,4,0,65
+2025-01-01 03:00:00,Somnath,Parking Lot A,7,0,62
+2025-01-01 04:00:00,Somnath,Parking Lot A,17,0,72
+2025-01-01 05:00:00,Somnath,Parking Lot A,34,0,93
+2025-01-01 06:00:00,Somnath,Parking Lot A,59,4,117
+2025-01-01 07:00:00,Somnath,Parking Lot A,88,30,139
+2025-01-01 08:00:00,Somnath,Parking Lot A,117,60,172
+2025-01-01 09:00:00,Somnath,Parking Lot A,141,85,194
+2025-01-01 10:00:00,Somnath,Parking Lot A,154,99,211
+2025-01-01 11:00:00,Somnath,Parking Lot A,153,93,211
+2025-01-01 12:00:00,Somnath,Parking Lot A,135,78,187
+2025-01-01 13:00:00,Somnath,Parking Lot A,109,56,165
+2025-01-01 14:00:00,Somnath,Parking Lot A,87,34,146
+2025-01-01 15:00:00,Somnath,Parking Lot A,84,26,140
+2025-01-01 16:00:00,Somnath,Parking Lot A,102,49,155
+2025-01-01 17:00:00,Somnath,Parking Lot A,133,77,192
+2025-01-01 18:00:00,Somnath,Parking Lot A,159,105,216
+2025-01-01 19:00:00,Somnath,Parking Lot A,163,108,221
+2025-01-01 20:00:00,Somnath,Parking Lot A,141,85,194
+2025-01-01 21:00:00,Somnath,Parking Lot A,103,45,158
+2025-01-01 22:00:00,Somnath,Parking Lot A,62,3,118
+2025-01-01 23:00:00,Somnath,Parking Lot A,30,0,87
+2025-01-02 00:00:00,Somnath,Parking Lot A,12,0,65
+2025-01-02 01:00:00,Somnath,Parking Lot A,3,0,62
+2025-01-02 02:00:00,Somnath,Parking Lot A,1,0,55
+2025-01-02 03:00:00,Somnath,Parking Lot A,4,0,57
+2025-01-02 04:00:00,Somnath,Parking Lot A,14,0,72
+2025-01-02 05:00:00,Somnath,Parking Lot A,32,0,86
+2025-01-02 06:00:00,Somnath,Parking Lot A,57,5,111
+2025-01-02 07:00:00,Somnath,Parking Lot A,86,31,141
+2025-01-02 08:00:00,Somnath,Parking Lot A,115,59,167
+2025-01-02 09:00:00,Somnath,Parking Lot A,139,85,198
+2025-01-02 10:00:00,Somnath,Parking Lot A,153,96,209
+2025-01-02 11:00:00,Somnath,Parking Lot A,151,100,206
+2025-01-02 12:00:00,Somnath,Parking Lot A,134,75,190
+2025-01-02 13:00:00,Somnath,Parking Lot A,107,54,168
+2025-01-02 14:00:00,Somnath,Parking Lot A,86,29,143
+2025-01-02 15:00:00,Somnath,Parking Lot A,82,29,137
+2025-01-02 16:00:00,Somnath,Parking Lot A,101,47,156
+2025-01-02 17:00:00,Somnath,Parking Lot A,132,74,188
+2025-01-02 18:00:00,Somnath,Parking Lot A,157,100,211
+2025-01-02 19:00:00,Somnath,Parking Lot A,162,106,217
+2025-01-02 20:00:00,Somnath,Parking Lot A,140,87,195
+2025-01-02 21:00:00,Somnath,Parking Lot A,101,42,158
+2025-01-02 22:00:00,Somnath,Parking Lot A,60,5,115
+2025-01-02 23:00:00,Somnath,Parking Lot A,29,0,88
+2025-01-03 00:00:00,Somnath,Parking Lot A,11,0,68
+2025-01-03 01:00:00,Somnath,Parking Lot A,2,0,54
+2025-01-03 02:00:00,Somnath,Parking Lot A,0,0,54
+2025-01-03 03:00:00,Somnath,Parking Lot A,4,0,60
+2025-01-03 04:00:00,Somnath,Parking Lot A,14,0,72
+2025-01-03 05:00:00,Somnath,Parking Lot A,33,0,88
+2025-01-03 06:00:00,Somnath,Parking Lot A,58,7,110
+2025-01-03 07:00:00,Somnath,Parking Lot A,88,28,143
+2025-01-03 08:00:00,Somnath,Parking Lot A,117,63,175
+2025-01-03 09:00:00,Somnath,Parking Lot A,142,87,198
+2025-01-03 10:00:00,Somnath,Parking Lot A,156,100,210
+2025-01-03 11:00:00,Somnath,Parking Lot A,155,98,211
+2025-01-03 12:00:00,Somnath,Parking Lot A,139,86,191
+2025-01-03 13:00:00,Somnath,Parking Lot A,114,57,173
+2025-01-03 14:00:00,Somnath,Parking Lot A,93,38,153
+2025-01-03 15:00:00,Somnath,Parking Lot A,91,37,148
+2025-01-03 16:00:00,Somnath,Parking Lot A,111,59,166
+2025-01-03 17:00:00,Somnath,Parking Lot A,143,91,198
+2025-01-03 18:00:00,Somnath,Parking Lot A,170,115,223
+2025-01-03 19:00:00,Somnath,Parking Lot A,176,116,233
+2025-01-03 20:00:00,Somnath,Parking Lot A,156,100,215
+2025-01-03 21:00:00,Somnath,Parking Lot A,119,62,173
+2025-01-03 22:00:00,Somnath,Parking Lot A,80,23,137
+2025-01-03 23:00:00,Somnath,Parking Lot A,50,0,103
+2025-01-04 00:00:00,Somnath,Parking Lot A,34,0,88
+2025-01-04 01:00:00,Somnath,Parking Lot A,27,0,82
+2025-01-04 02:00:00,Somnath,Parking Lot A,27,0,84
+2025-01-04 03:00:00,Somnath,Parking Lot A,32,0,90
+2025-01-04 04:00:00,Somnath,Parking Lot A,44,0,98
+2025-01-04 05:00:00,Somnath,Parking Lot A,64,5,121
+2025-01-04 06:00:00,Somnath,Parking Lot A,91,36,148
+2025-01-04 07:00:00,Somnath,Parking Lot A,122,67,177
+2025-01-04 08:00:00,Somnath,Parking Lot A,153,92,208
+2025-01-04 09:00:00,Somnath,Parking Lot A,178,124,230
+2025-01-04 10:00:00,Somnath,Parking Lot A,194,140,248
+2025-01-04 11:00:00,Somnath,Parking Lot A,194,134,250
+2025-01-04 12:00:00,Somnath,Parking Lot A,178,123,230
+2025-01-04 13:00:00,Somnath,Parking Lot A,154,98,211
+2025-01-04 14:00:00,Somnath,Parking Lot A,134,79,191
+2025-01-04 15:00:00,Somnath,Parking Lot A,132,76,187
+2025-01-04 16:00:00,Somnath,Parking Lot A,151,97,209
+2025-01-04 17:00:00,Somnath,Parking Lot A,183,128,239
+2025-01-04 18:00:00,Somnath,Parking Lot A,210,155,262
+2025-01-04 19:00:00,Somnath,Parking Lot A,215,153,271
+2025-01-04 20:00:00,Somnath,Parking Lot A,194,136,252
+2025-01-04 21:00:00,Somnath,Parking Lot A,156,100,208
+2025-01-04 22:00:00,Somnath,Parking Lot A,115,61,171
+2025-01-04 23:00:00,Somnath,Parking Lot A,84,26,139
+2025-01-05 00:00:00,Somnath,Parking Lot A,66,6,123
+2025-01-05 01:00:00,Somnath,Parking Lot A,57,0,113
+2025-01-05 02:00:00,Somnath,Parking Lot A,55,0,107
+2025-01-05 03:00:00,Somnath,Parking Lot A,58,5,116
+2025-01-05 04:00:00,Somnath,Parking Lot A,67,7,120
+2025-01-05 05:00:00,Somnath,Parking Lot A,84,25,137
+2025-01-05 06:00:00,Somnath,Parking Lot A,109,55,162
+2025-01-05 07:00:00,Somnath,Parking Lot A,136,80,191
+2025-01-05 08:00:00,Somnath,Parking Lot A,164,105,221
+2025-01-05 09:00:00,Somnath,Parking Lot A,187,135,241
+2025-01-05 10:00:00,Somnath,Parking Lot A,199,141,255
+2025-01-05 11:00:00,Somnath,Parking Lot A,196,144,250
+2025-01-05 12:00:00,Somnath,Parking Lot A,177,121,232
+2025-01-05 13:00:00,Somnath,Parking Lot A,149,94,205
+2025-01-05 14:00:00,Somnath,Parking Lot A,126,74,185
+2025-01-05 15:00:00,Somnath,Parking Lot A,120,63,174
+2025-01-05 16:00:00,Somnath,Parking Lot A,137,79,191
+2025-01-05 17:00:00,Somnath,Parking Lot A,166,111,220
+2025-01-05 18:00:00,Somnath,Parking Lot A,190,134,242
+2025-01-05 19:00:00,Somnath,Parking Lot A,192,137,250
+2025-01-05 20:00:00,Somnath,Parking Lot A,168,113,224
+2025-01-05 21:00:00,Somnath,Parking Lot A,127,72,187
+2025-01-05 22:00:00,Somnath,Parking Lot A,85,33,138
+2025-01-05 23:00:00,Somnath,Parking Lot A,51,0,110
+2025-01-06 00:00:00,Somnath,Parking Lot A,31,0,86
+2025-01-06 01:00:00,Somnath,Parking Lot A,20,0,76
+2025-01-06 02:00:00,Somnath,Parking Lot A,16,0,75
+2025-01-06 03:00:00,Somnath,Parking Lot A,18,0,78
+2025-01-06 04:00:00,Somnath,Parking Lot A,26,0,80
+2025-01-06 05:00:00,Somnath,Parking Lot A,42,0,102
+2025-01-06 06:00:00,Somnath,Parking Lot A,66,8,121
+2025-01-06 07:00:00,Somnath,Parking Lot A,93,36,148
+2025-01-06 08:00:00,Somnath,Parking Lot A,121,67,173
+2025-01-06 09:00:00,Somnath,Parking Lot A,144,86,200
+2025-01-06 10:00:00,Somnath,Parking Lot A,156,98,209
+2025-01-06 11:00:00,Somnath,Parking Lot A,154,95,212
+2025-01-06 12:00:00,Somnath,Parking Lot A,135,81,191
+2025-01-06 13:00:00,Somnath,Parking Lot A,108,55,169
+2025-01-06 14:00:00,Somnath,Parking Lot A,86,29,142
+2025-01-06 15:00:00,Somnath,Parking Lot A,82,27,134
+2025-01-06 16:00:00,Somnath,Parking Lot A,100,47,152
+2025-01-06 17:00:00,Somnath,Parking Lot A,130,76,185
+2025-01-06 18:00:00,Somnath,Parking Lot A,155,98,211
+2025-01-06 19:00:00,Somnath,Parking Lot A,159,100,213
+2025-01-06 20:00:00,Somnath,Parking Lot A,137,80,190
+2025-01-06 21:00:00,Somnath,Parking Lot A,99,43,153
+2025-01-06 22:00:00,Somnath,Parking Lot A,57,0,112
+2025-01-06 23:00:00,Somnath,Parking Lot A,26,0,83
+2024-12-31 00:00:00,Somnath,Precinct Center,43,0,207
+2024-12-31 01:00:00,Somnath,Precinct Center,17,0,185
+2024-12-31 02:00:00,Somnath,Precinct Center,11,0,183
+2024-12-31 03:00:00,Somnath,Precinct Center,21,0,185
+2024-12-31 04:00:00,Somnath,Precinct Center,51,0,223
+2024-12-31 05:00:00,Somnath,Precinct Center,106,0,272
+2024-12-31 06:00:00,Somnath,Precinct Center,182,0,339
+2024-12-31 07:00:00,Somnath,Precinct Center,269,97,445
+2024-12-31 08:00:00,Somnath,Precinct Center,356,187,519
+2024-12-31 09:00:00,Somnath,Precinct Center,429,264,594
+2024-12-31 10:00:00,Somnath,Precinct Center,470,294,628
+2024-12-31 11:00:00,Somnath,Precinct Center,466,289,629
+2024-12-31 12:00:00,Somnath,Precinct Center,415,240,582
+2024-12-31 13:00:00,Somnath,Precinct Center,337,165,497
+2024-12-31 14:00:00,Somnath,Precinct Center,273,103,430
+2024-12-31 15:00:00,Somnath,Precinct Center,262,99,422
+2024-12-31 16:00:00,Somnath,Precinct Center,317,154,487
+2024-12-31 17:00:00,Somnath,Precinct Center,410,243,578
+2024-12-31 18:00:00,Somnath,Precinct Center,488,325,654
+2024-12-31 19:00:00,Somnath,Precinct Center,502,346,676
+2024-12-31 20:00:00,Somnath,Precinct Center,438,275,604
+2024-12-31 21:00:00,Somnath,Precinct Center,321,146,485
+2024-12-31 22:00:00,Somnath,Precinct Center,197,25,373
+2024-12-31 23:00:00,Somnath,Precinct Center,102,0,271
+2025-01-01 00:00:00,Somnath,Precinct Center,45,0,216
+2025-01-01 01:00:00,Somnath,Precinct Center,20,0,191
+2025-01-01 02:00:00,Somnath,Precinct Center,13,0,174
+2025-01-01 03:00:00,Somnath,Precinct Center,23,0,186
+2025-01-01 04:00:00,Somnath,Precinct Center,52,0,206
+2025-01-01 05:00:00,Somnath,Precinct Center,106,0,287
+2025-01-01 06:00:00,Somnath,Precinct Center,181,9,344
+2025-01-01 07:00:00,Somnath,Precinct Center,267,92,440
+2025-01-01 08:00:00,Somnath,Precinct Center,354,185,514
+2025-01-01 09:00:00,Somnath,Precinct Center,425,248,600
+2025-01-01 10:00:00,Somnath,Precinct Center,466,294,638
+2025-01-01 11:00:00,Somnath,Precinct Center,461,298,642
+2025-01-01 12:00:00,Somnath,Precinct Center,410,250,575
+2025-01-01 13:00:00,Somnath,Precinct Center,331,173,501
+2025-01-01 14:00:00,Somnath,Precinct Center,267,111,449
+2025-01-01 15:00:00,Somnath,Precinct Center,255,83,427
+2025-01-01 16:00:00,Somnath,Precinct Center,310,142,469
+2025-01-01 17:00:00,Somnath,Precinct Center,403,226,566
+2025-01-01 18:00:00,Somnath,Precinct Center,480,303,640
+2025-01-01 19:00:00,Somnath,Precinct Center,494,333,658
+2025-01-01 20:00:00,Somnath,Precinct Center,430,259,594
+2025-01-01 21:00:00,Somnath,Precinct Center,313,151,486
+2025-01-01 22:00:00,Somnath,Precinct Center,190,23,357
+2025-01-01 23:00:00,Somnath,Precinct Center,94,0,261
+2025-01-02 00:00:00,Somnath,Precinct Center,38,0,206
+2025-01-02 01:00:00,Somnath,Precinct Center,13,0,168
+2025-01-02 02:00:00,Somnath,Precinct Center,7,0,178
+2025-01-02 03:00:00,Somnath,Precinct Center,17,0,188
+2025-01-02 04:00:00,Somnath,Precinct Center,47,0,212
+2025-01-02 05:00:00,Somnath,Precinct Center,101,0,264
+2025-01-02 06:00:00,Somnath,Precinct Center,176,13,351
+2025-01-02 07:00:00,Somnath,Precinct Center,263,103,432
+2025-01-02 08:00:00,Somnath,Precinct Center,350,182,505
+2025-01-02 09:00:00,Somnath,Precinct Center,422,264,599
+2025-01-02 10:00:00,Somnath,Precinct Center,463,301,632
+2025-01-02 11:00:00,Somnath,Precinct Center,458,280,618
+2025-01-02 12:00:00,Somnath,Precinct Center,407,245,576
+2025-01-02 13:00:00,Somnath,Precinct Center,328,167,482
+2025-01-02 14:00:00,Somnath,Precinct Center,264,98,435
+2025-01-02 15:00:00,Somnath,Precinct Center,252,76,427
+2025-01-02 16:00:00,Somnath,Precinct Center,307,138,480
+2025-01-02 17:00:00,Somnath,Precinct Center,400,234,574
+2025-01-02 18:00:00,Somnath,Precinct Center,477,312,643
+2025-01-02 19:00:00,Somnath,Precinct Center,491,324,666
+2025-01-02 20:00:00,Somnath,Precinct Center,427,260,591
+2025-01-02 21:00:00,Somnath,Precinct Center,311,133,471
+2025-01-02 22:00:00,Somnath,Precinct Center,187,21,355
+2025-01-02 23:00:00,Somnath,Precinct Center,92,0,244
+2025-01-03 00:00:00,Somnath,Precinct Center,36,0,209
+2025-01-03 01:00:00,Somnath,Precinct Center,12,0,184
+2025-01-03 02:00:00,Somnath,Precinct Center,6,0,180
+2025-01-03 03:00:00,Somnath,Precinct Center,16,0,191
+2025-01-03 04:00:00,Somnath,Precinct Center,47,0,218
+2025-01-03 05:00:00,Somnath,Precinct Center,102,0,271
+2025-01-03 06:00:00,Somnath,Precinct Center,179,13,333
+2025-01-03 07:00:00,Somnath,Precinct Center,268,112,436
+2025-01-03 08:00:00,Somnath,Precinct Center,356,181,512
+2025-01-03 09:00:00,Somnath,Precinct Center,430,263,585
+2025-01-03 10:00:00,Somnath,Precinct Center,473,299,636
+2025-01-03 11:00:00,Somnath,Precinct Center,471,307,632
+2025-01-03 12:00:00,Somnath,Precinct Center,423,250,588
+2025-01-03 13:00:00,Somnath,Precinct Center,347,191,529
+2025-01-03 14:00:00,Somnath,Precinct Center,286,101,450
+2025-01-03 15:00:00,Somnath,Precinct Center,279,100,451
+2025-01-03 16:00:00,Somnath,Precinct Center,337,171,512
+2025-01-03 17:00:00,Somnath,Precinct Center,434,268,595
+2025-01-03 18:00:00,Somnath,Precinct Center,516,352,681
+2025-01-03 19:00:00,Somnath,Precinct Center,534,362,709
+2025-01-03 20:00:00,Somnath,Precinct Center,475,307,651
+2025-01-03 21:00:00,Somnath,Precinct Center,364,199,528
+2025-01-03 22:00:00,Somnath,Precinct Center,245,67,408
+2025-01-03 23:00:00,Somnath,Precinct Center,155,0,319
+2025-01-04 00:00:00,Somnath,Precinct Center,105,0,275
+2025-01-04 01:00:00,Somnath,Precinct Center,85,0,252
+2025-01-04 02:00:00,Somnath,Precinct Center,85,0,247
+2025-01-04 03:00:00,Somnath,Precinct Center,100,0,284
+2025-01-04 04:00:00,Somnath,Precinct Center,136,0,293
+2025-01-04 05:00:00,Somnath,Precinct Center,196,24,374
+2025-01-04 06:00:00,Somnath,Precinct Center,277,110,451
+2025-01-04 07:00:00,Somnath,Precinct Center,370,190,536
+2025-01-04 08:00:00,Somnath,Precinct Center,462,282,631
+2025-01-04 09:00:00,Somnath,Precinct Center,540,383,706
+2025-01-04 10:00:00,Somnath,Precinct Center,586,419,760
+2025-01-04 11:00:00,Somnath,Precinct Center,587,419,744
+2025-01-04 12:00:00,Somnath,Precinct Center,541,361,715
+2025-01-04 13:00:00,Somnath,Precinct Center,467,309,623
+2025-01-04 14:00:00,Somnath,Precinct Center,407,243,578
+2025-01-04 15:00:00,Somnath,Precinct Center,400,236,559
+2025-01-04 16:00:00,Somnath,Precinct Center,459,293,618
+2025-01-04 17:00:00,Somnath,Precinct Center,555,390,729
+2025-01-04 18:00:00,Somnath,Precinct Center,636,469,808
+2025-01-04 19:00:00,Somnath,Precinct Center,652,471,803
+2025-01-04 20:00:00,Somnath,Precinct Center,590,436,753
+2025-01-04 21:00:00,Somnath,Precinct Center,475,310,650
+2025-01-04 22:00:00,Somnath,Precinct Center,353,166,518
+2025-01-04 23:00:00,Somnath,Precinct Center,258,84,421
+2025-01-05 00:00:00,Somnath,Precinct Center,202,31,374
+2025-01-05 01:00:00,Somnath,Precinct Center,177,12,350
+2025-01-05 02:00:00,Somnath,Precinct Center,170,0,332
+2025-01-05 03:00:00,Somnath,Precinct Center,178,16,346
+2025-01-05 04:00:00,Somnath,Precinct Center,206,34,373
+2025-01-05 05:00:00,Somnath,Precinct Center,258,100,426
+2025-01-05 06:00:00,Somnath,Precinct Center,331,178,513
+2025-01-05 07:00:00,Somnath,Precinct Center,415,253,573
+2025-01-05 08:00:00,Somnath,Precinct Center,498,340,673
+2025-01-05 09:00:00,Somnath,Precinct Center,566,397,736
+2025-01-05 10:00:00,Somnath,Precinct Center,603,442,765
+2025-01-05 11:00:00,Somnath,Precinct Center,594,428,750
+2025-01-05 12:00:00,Somnath,Precinct Center,538,377,714
+2025-01-05 13:00:00,Somnath,Precinct Center,454,285,607
+2025-01-05 14:00:00,Somnath,Precinct Center,384,222,564
+2025-01-05 15:00:00,Somnath,Precinct Center,367,192,538
+2025-01-05 16:00:00,Somnath,Precinct Center,416,251,581
+2025-01-05 17:00:00,Somnath,Precinct Center,503,341,672
+2025-01-05 18:00:00,Somnath,Precinct Center,575,394,744
+2025-01-05 19:00:00,Somnath,Precinct Center,583,416,764
+2025-01-05 20:00:00,Somnath,Precinct Center,512,338,677
+2025-01-05 21:00:00,Somnath,Precinct Center,390,220,568
+2025-01-05 22:00:00,Somnath,Precinct Center,260,100,424
+2025-01-05 23:00:00,Somnath,Precinct Center,159,0,316
+2025-01-06 00:00:00,Somnath,Precinct Center,97,0,266
+2025-01-06 01:00:00,Somnath,Precinct Center,66,0,223
+2025-01-06 02:00:00,Somnath,Precinct Center,54,0,221
+2025-01-06 03:00:00,Somnath,Precinct Center,58,0,228
+2025-01-06 04:00:00,Somnath,Precinct Center,83,0,255
+2025-01-06 05:00:00,Somnath,Precinct Center,132,0,304
+2025-01-06 06:00:00,Somnath,Precinct Center,202,28,376
+2025-01-06 07:00:00,Somnath,Precinct Center,285,121,446
+2025-01-06 08:00:00,Somnath,Precinct Center,368,214,542
+2025-01-06 09:00:00,Somnath,Precinct Center,436,271,586
+2025-01-06 10:00:00,Somnath,Precinct Center,473,312,644
+2025-01-06 11:00:00,Somnath,Precinct Center,465,293,634
+2025-01-06 12:00:00,Somnath,Precinct Center,411,246,582
+2025-01-06 13:00:00,Somnath,Precinct Center,330,169,496
+2025-01-06 14:00:00,Somnath,Precinct Center,263,103,435
+2025-01-06 15:00:00,Somnath,Precinct Center,250,94,417
+2025-01-06 16:00:00,Somnath,Precinct Center,303,152,476
+2025-01-06 17:00:00,Somnath,Precinct Center,394,235,564
+2025-01-06 18:00:00,Somnath,Precinct Center,470,292,636
+2025-01-06 19:00:00,Somnath,Precinct Center,483,310,647
+2025-01-06 20:00:00,Somnath,Precinct Center,418,254,588
+2025-01-06 21:00:00,Somnath,Precinct Center,302,126,465
+2025-01-06 22:00:00,Somnath,Precinct Center,177,11,339
+2025-01-06 23:00:00,Somnath,Precinct Center,82,0,263
+2024-12-31 00:00:00,Ambaji,Main Gate,0,0,532
+2024-12-31 01:00:00,Ambaji,Main Gate,0,0,524
+2024-12-31 02:00:00,Ambaji,Main Gate,0,0,505
+2024-12-31 03:00:00,Ambaji,Main Gate,0,0,558
+2024-12-31 04:00:00,Ambaji,Main Gate,0,0,571
+2024-12-31 05:00:00,Ambaji,Main Gate,55,0,689
+2024-12-31 06:00:00,Ambaji,Main Gate,171,0,739
+2024-12-31 07:00:00,Ambaji,Main Gate,307,0,902
+2024-12-31 08:00:00,Ambaji,Main Gate,445,0,1080
+2024-12-31 09:00:00,Ambaji,Main Gate,562,1,1182
+2024-12-31 10:00:00,Ambaji,Main Gate,630,45,1206
+2024-12-31 11:00:00,Ambaji,Main Gate,624,53,1241
+2024-12-31 12:00:00,Ambaji,Main Gate,543,0,1116
+2024-12-31 13:00:00,Ambaji,Main Gate,423,0,998
+2024-12-31 14:00:00,Ambaji,Main Gate,329,0,961
+2024-12-31 15:00:00,Ambaji,Main Gate,318,0,923
+2024-12-31 16:00:00,Ambaji,Main Gate,405,0,983
+2024-12-31 17:00:00,Ambaji,Main Gate,547,0,1140
+2024-12-31 18:00:00,Ambaji,Main Gate,662,58,1254
+2024-12-31 19:00:00,Ambaji,Main Gate,681,121,1351
+2024-12-31 20:00:00,Ambaji,Main Gate,585,37,1186
+2024-12-31 21:00:00,Ambaji,Main Gate,413,0,1034
+2024-12-31 22:00:00,Ambaji,Main Gate,229,0,835
+2024-12-31 23:00:00,Ambaji,Main Gate,85,0,712
+2025-01-01 00:00:00,Ambaji,Main Gate,0,0,574
+2025-01-01 01:00:00,Ambaji,Main Gate,0,0,568
+2025-01-01 02:00:00,Ambaji,Main Gate,0,0,565
+2025-01-01 03:00:00,Ambaji,Main Gate,0,0,559
+2025-01-01 04:00:00,Ambaji,Main Gate,10,0,609
+2025-01-01 05:00:00,Ambaji,Main Gate,92,0,695
+2025-01-01 06:00:00,Ambaji,Main Gate,205,0,806
+2025-01-01 07:00:00,Ambaji,Main Gate,338,0,908
+2025-01-01 08:00:00,Ambaji,Main Gate,473,0,1097
+2025-01-01 09:00:00,Ambaji,Main Gate,588,0,1181
+2025-01-01 10:00:00,Ambaji,Main Gate,653,47,1265
+2025-01-01 11:00:00,Ambaji,Main Gate,646,50,1247
+2025-01-01 12:00:00,Ambaji,Main Gate,563,0,1148
+2025-01-01 13:00:00,Ambaji,Main Gate,442,0,1011
+2025-01-01 14:00:00,Ambaji,Main Gate,346,0,927
+2025-01-01 15:00:00,Ambaji,Main Gate,334,0,928
+2025-01-01 16:00:00,Ambaji,Main Gate,421,0,991
+2025-01-01 17:00:00,Ambaji,Main Gate,563,0,1118
+2025-01-01 18:00:00,Ambaji,Main Gate,678,93,1295
+2025-01-01 19:00:00,Ambaji,Main Gate,696,74,1247
+2025-01-01 20:00:00,Ambaji,Main Gate,600,0,1204
+2025-01-01 21:00:00,Ambaji,Main Gate,428,0,969
+2025-01-01 22:00:00,Ambaji,Main Gate,245,0,792
+2025-01-01 23:00:00,Ambaji,Main Gate,100,0,677
+2025-01-02 00:00:00,Ambaji,Main Gate,13,0,666
+2025-01-02 01:00:00,Ambaji,Main Gate,0,0,533
+2025-01-02 02:00:00,Ambaji,Main Gate,0,0,530
+2025-01-02 03:00:00,Ambaji,Main Gate,0,0,595
+2025-01-02 04:00:00,Ambaji,Main Gate,25,0,612
+2025-01-02 05:00:00,Ambaji,Main Gate,106,0,667
+2025-01-02 06:00:00,Ambaji,Main Gate,218,0,808
+2025-01-02 07:00:00,Ambaji,Main Gate,350,0,952
+2025-01-02 08:00:00,Ambaji,Main Gate,484,0,1077
+2025-01-02 09:00:00,Ambaji,Main Gate,598,23,1188
+2025-01-02 10:00:00,Ambaji,Main Gate,661,81,1216
+2025-01-02 11:00:00,Ambaji,Main Gate,651,69,1222
+2025-01-02 12:00:00,Ambaji,Main Gate,567,0,1161
+2025-01-02 13:00:00,Ambaji,Main Gate,443,0,1045
+2025-01-02 14:00:00,Ambaji,Main Gate,345,0,908
+2025-01-02 15:00:00,Ambaji,Main Gate,330,0,892
+2025-01-02 16:00:00,Ambaji,Main Gate,414,0,1053
+2025-01-02 17:00:00,Ambaji,Main Gate,553,0,1147
+2025-01-02 18:00:00,Ambaji,Main Gate,665,33,1272
+2025-01-02 19:00:00,Ambaji,Main Gate,680,83,1272
+2025-01-02 20:00:00,Ambaji,Main Gate,582,0,1168
+2025-01-02 21:00:00,Ambaji,Main Gate,407,0,996
+2025-01-02 22:00:00,Ambaji,Main Gate,222,0,826
+2025-01-02 23:00:00,Ambaji,Main Gate,76,0,691
+2025-01-03 00:00:00,Ambaji,Main Gate,0,0,578
+2025-01-03 01:00:00,Ambaji,Main Gate,0,0,491
+2025-01-03 02:00:00,Ambaji,Main Gate,0,0,555
+2025-01-03 03:00:00,Ambaji,Main Gate,0,0,496
+2025-01-03 04:00:00,Ambaji,Main Gate,0,0,596
+2025-01-03 05:00:00,Ambaji,Main Gate,83,0,716
+2025-01-03 06:00:00,Ambaji,Main Gate,198,0,781
+2025-01-03 07:00:00,Ambaji,Main Gate,333,0,890
+2025-01-03 08:00:00,Ambaji,Main Gate,472,0,1030
+2025-01-03 09:00:00,Ambaji,Main Gate,591,20,1188
+2025-01-03 10:00:00,Ambaji,Main Gate,661,102,1234
+2025-01-03 11:00:00,Ambaji,Main Gate,658,56,1261
+2025-01-03 12:00:00,Ambaji,Main Gate,582,0,1158
+2025-01-03 13:00:00,Ambaji,Main Gate,467,0,1061
+2025-01-03 14:00:00,Ambaji,Main Gate,378,0,967
+2025-01-03 15:00:00,Ambaji,Main Gate,374,0,967
+2025-01-03 16:00:00,Ambaji,Main Gate,470,0,1051
+2025-01-03 17:00:00,Ambaji,Main Gate,621,45,1194
+2025-01-03 18:00:00,Ambaji,Main Gate,746,138,1331
+2025-01-03 19:00:00,Ambaji,Main Gate,775,183,1346
+2025-01-03 20:00:00,Ambaji,Main Gate,690,114,1269
+2025-01-03 21:00:00,Ambaji,Main Gate,530,0,1099
+2025-01-03 22:00:00,Ambaji,Main Gate,359,0,939
+2025-01-03 23:00:00,Ambaji,Main Gate,227,0,833
+2025-01-04 00:00:00,Ambaji,Main Gate,153,0,767
+2025-01-04 01:00:00,Ambaji,Main Gate,125,0,746
+2025-01-04 02:00:00,Ambaji,Main Gate,129,0,720
+2025-01-04 03:00:00,Ambaji,Main Gate,160,0,757
+2025-01-04 04:00:00,Ambaji,Main Gate,221,0,831
+2025-01-04 05:00:00,Ambaji,Main Gate,317,0,882
+2025-01-04 06:00:00,Ambaji,Main Gate,443,0,1042
+2025-01-04 07:00:00,Ambaji,Main Gate,589,32,1154
+2025-01-04 08:00:00,Ambaji,Main Gate,737,175,1322
+2025-01-04 09:00:00,Ambaji,Main Gate,864,293,1462
+2025-01-04 10:00:00,Ambaji,Main Gate,941,331,1546
+2025-01-04 11:00:00,Ambaji,Main Gate,944,360,1543
+2025-01-04 12:00:00,Ambaji,Main Gate,872,264,1470
+2025-01-04 13:00:00,Ambaji,Main Gate,760,152,1390
+2025-01-04 14:00:00,Ambaji,Main Gate,672,85,1255
+2025-01-04 15:00:00,Ambaji,Main Gate,667,69,1296
+2025-01-04 16:00:00,Ambaji,Main Gate,760,148,1362
+2025-01-04 17:00:00,Ambaji,Main Gate,906,310,1484
+2025-01-04 18:00:00,Ambaji,Main Gate,1024,446,1599
+2025-01-04 19:00:00,Ambaji,Main Gate,1045,426,1642
+2025-01-04 20:00:00,Ambaji,Main Gate,951,346,1530
+2025-01-04 21:00:00,Ambaji,Main Gate,779,222,1404
+2025-01-04 22:00:00,Ambaji,Main Gate,594,0,1179
+2025-01-04 23:00:00,Ambaji,Main Gate,448,0,1076
+2025-01-05 00:00:00,Ambaji,Main Gate,357,0,950
+2025-01-05 01:00:00,Ambaji,Main Gate,311,0,908
+2025-01-05 02:00:00,Ambaji,Main Gate,296,0,903
+2025-01-05 03:00:00,Ambaji,Main Gate,306,0,874
+2025-01-05 04:00:00,Ambaji,Main Gate,345,0,938
+2025-01-05 05:00:00,Ambaji,Main Gate,419,0,1040
+2025-01-05 06:00:00,Ambaji,Main Gate,522,0,1109
+2025-01-05 07:00:00,Ambaji,Main Gate,644,59,1222
+2025-01-05 08:00:00,Ambaji,Main Gate,767,173,1352
+2025-01-05 09:00:00,Ambaji,Main Gate,869,267,1488
+2025-01-05 10:00:00,Ambaji,Main Gate,922,320,1504
+2025-01-05 11:00:00,Ambaji,Main Gate,900,266,1459
+2025-01-05 12:00:00,Ambaji,Main Gate,803,225,1443
+2025-01-05 13:00:00,Ambaji,Main Gate,667,90,1292
+2025-01-05 14:00:00,Ambaji,Main Gate,556,0,1153
+2025-01-05 15:00:00,Ambaji,Main Gate,528,0,1092
+2025-01-05 16:00:00,Ambaji,Main Gate,599,0,1199
+2025-01-05 17:00:00,Ambaji,Main Gate,725,102,1323
+2025-01-05 18:00:00,Ambaji,Main Gate,824,209,1421
+2025-01-05 19:00:00,Ambaji,Main Gate,827,197,1373
+2025-01-05 20:00:00,Ambaji,Main Gate,716,134,1336
+2025-01-05 21:00:00,Ambaji,Main Gate,529,0,1180
+2025-01-05 22:00:00,Ambaji,Main Gate,331,0,960
+2025-01-05 23:00:00,Ambaji,Main Gate,173,0,818
+2025-01-06 00:00:00,Ambaji,Main Gate,72,0,655
+2025-01-06 01:00:00,Ambaji,Main Gate,18,0,579
+2025-01-06 02:00:00,Ambaji,Main Gate,0,0,579
+2025-01-06 03:00:00,Ambaji,Main Gate,3,0,569
+2025-01-06 04:00:00,Ambaji,Main Gate,40,0,654
+2025-01-06 05:00:00,Ambaji,Main Gate,112,0,677
+2025-01-06 06:00:00,Ambaji,Main Gate,217,0,784
+2025-01-06 07:00:00,Ambaji,Main Gate,342,0,947
+2025-01-06 08:00:00,Ambaji,Main Gate,470,0,1058
+2025-01-06 09:00:00,Ambaji,Main Gate,578,0,1169
+2025-01-06 10:00:00,Ambaji,Main Gate,638,58,1232
+2025-01-06 11:00:00,Ambaji,Main Gate,626,4,1228
+2025-01-06 12:00:00,Ambaji,Main Gate,539,0,1174
+2025-01-06 13:00:00,Ambaji,Main Gate,415,0,1009
+2025-01-06 14:00:00,Ambaji,Main Gate,316,0,894
+2025-01-06 15:00:00,Ambaji,Main Gate,302,0,875
+2025-01-06 16:00:00,Ambaji,Main Gate,388,0,980
+2025-01-06 17:00:00,Ambaji,Main Gate,528,0,1199
+2025-01-06 18:00:00,Ambaji,Main Gate,643,53,1280
+2025-01-06 19:00:00,Ambaji,Main Gate,661,70,1248
+2025-01-06 20:00:00,Ambaji,Main Gate,566,10,1163
+2025-01-06 21:00:00,Ambaji,Main Gate,395,0,986
+2025-01-06 22:00:00,Ambaji,Main Gate,213,0,825
+2025-01-06 23:00:00,Ambaji,Main Gate,71,0,701
+2024-12-31 00:00:00,Ambaji,North Gate,0,0,109
+2024-12-31 01:00:00,Ambaji,North Gate,0,0,101
+2024-12-31 02:00:00,Ambaji,North Gate,0,0,94
+2024-12-31 03:00:00,Ambaji,North Gate,0,0,92
+2024-12-31 04:00:00,Ambaji,North Gate,0,0,118
+2024-12-31 05:00:00,Ambaji,North Gate,10,0,128
+2024-12-31 06:00:00,Ambaji,North Gate,33,0,157
+2024-12-31 07:00:00,Ambaji,North Gate,60,0,181
+2024-12-31 08:00:00,Ambaji,North Gate,88,0,218
+2024-12-31 09:00:00,Ambaji,North Gate,111,0,233
+2024-12-31 10:00:00,Ambaji,North Gate,124,2,249
+2024-12-31 11:00:00,Ambaji,North Gate,123,0,247
+2024-12-31 12:00:00,Ambaji,North Gate,107,0,234
+2024-12-31 13:00:00,Ambaji,North Gate,83,0,204
+2024-12-31 14:00:00,Ambaji,North Gate,64,0,185
+2024-12-31 15:00:00,Ambaji,North Gate,62,0,184
+2024-12-31 16:00:00,Ambaji,North Gate,80,0,207
+2024-12-31 17:00:00,Ambaji,North Gate,109,0,233
+2024-12-31 18:00:00,Ambaji,North Gate,132,5,253
+2024-12-31 19:00:00,Ambaji,North Gate,135,17,252
+2024-12-31 20:00:00,Ambaji,North Gate,115,0,242
+2024-12-31 21:00:00,Ambaji,North Gate,81,0,203
+2024-12-31 22:00:00,Ambaji,North Gate,44,0,165
+2024-12-31 23:00:00,Ambaji,North Gate,15,0,130
+2025-01-01 00:00:00,Ambaji,North Gate,0,0,116
+2025-01-01 01:00:00,Ambaji,North Gate,0,0,100
+2025-01-01 02:00:00,Ambaji,North Gate,0,0,115
+2025-01-01 03:00:00,Ambaji,North Gate,0,0,110
+2025-01-01 04:00:00,Ambaji,North Gate,0,0,116
+2025-01-01 05:00:00,Ambaji,North Gate,17,0,132
+2025-01-01 06:00:00,Ambaji,North Gate,40,0,156
+2025-01-01 07:00:00,Ambaji,North Gate,66,0,191
+2025-01-01 08:00:00,Ambaji,North Gate,93,0,217
+2025-01-01 09:00:00,Ambaji,North Gate,116,0,250
+2025-01-01 10:00:00,Ambaji,North Gate,129,4,260
+2025-01-01 11:00:00,Ambaji,North Gate,128,9,244
+2025-01-01 12:00:00,Ambaji,North Gate,111,0,231
+2025-01-01 13:00:00,Ambaji,North Gate,87,0,216
+2025-01-01 14:00:00,Ambaji,North Gate,68,0,185
+2025-01-01 15:00:00,Ambaji,North Gate,66,0,186
+2025-01-01 16:00:00,Ambaji,North Gate,83,0,197
+2025-01-01 17:00:00,Ambaji,North Gate,112,0,230
+2025-01-01 18:00:00,Ambaji,North Gate,135,15,250
+2025-01-01 19:00:00,Ambaji,North Gate,138,27,257
+2025-01-01 20:00:00,Ambaji,North Gate,119,0,239
+2025-01-01 21:00:00,Ambaji,North Gate,84,0,199
+2025-01-01 22:00:00,Ambaji,North Gate,47,0,173
+2025-01-01 23:00:00,Ambaji,North Gate,19,0,139
+2025-01-02 00:00:00,Ambaji,North Gate,1,0,123
+2025-01-02 01:00:00,Ambaji,North Gate,0,0,126
+2025-01-02 02:00:00,Ambaji,North Gate,0,0,110
+2025-01-02 03:00:00,Ambaji,North Gate,0,0,111
+2025-01-02 04:00:00,Ambaji,North Gate,3,0,121
+2025-01-02 05:00:00,Ambaji,North Gate,20,0,142
+2025-01-02 06:00:00,Ambaji,North Gate,43,0,161
+2025-01-02 07:00:00,Ambaji,North Gate,69,0,187
+2025-01-02 08:00:00,Ambaji,North Gate,96,0,219
+2025-01-02 09:00:00,Ambaji,North Gate,118,0,242
+2025-01-02 10:00:00,Ambaji,North Gate,131,18,247
+2025-01-02 11:00:00,Ambaji,North Gate,129,12,262
+2025-01-02 12:00:00,Ambaji,North Gate,112,0,221
+2025-01-02 13:00:00,Ambaji,North Gate,87,0,201
+2025-01-02 14:00:00,Ambaji,North Gate,68,0,178
+2025-01-02 15:00:00,Ambaji,North Gate,65,0,181
+2025-01-02 16:00:00,Ambaji,North Gate,82,0,200
+2025-01-02 17:00:00,Ambaji,North Gate,110,0,236
+2025-01-02 18:00:00,Ambaji,North Gate,132,1,250
+2025-01-02 19:00:00,Ambaji,North Gate,135,14,262
+2025-01-02 20:00:00,Ambaji,North Gate,115,0,233
+2025-01-02 21:00:00,Ambaji,North Gate,80,0,205
+2025-01-02 22:00:00,Ambaji,North Gate,43,0,158
+2025-01-02 23:00:00,Ambaji,North Gate,13,0,134
+2025-01-03 00:00:00,Ambaji,North Gate,0,0,108
+2025-01-03 01:00:00,Ambaji,North Gate,0,0,103
+2025-01-03 02:00:00,Ambaji,North Gate,0,0,108
+2025-01-03 03:00:00,Ambaji,North Gate,0,0,112
+2025-01-03 04:00:00,Ambaji,North Gate,0,0,120
+2025-01-03 05:00:00,Ambaji,North Gate,15,0,127
+2025-01-03 06:00:00,Ambaji,North Gate,39,0,148
+2025-01-03 07:00:00,Ambaji,North Gate,66,0,191
+2025-01-03 08:00:00,Ambaji,North Gate,93,0,216
+2025-01-03 09:00:00,Ambaji,North Gate,117,0,236
+2025-01-03 10:00:00,Ambaji,North Gate,131,16,250
+2025-01-03 11:00:00,Ambaji,North Gate,130,5,246
+2025-01-03 12:00:00,Ambaji,North Gate,115,0,240
+2025-01-03 13:00:00,Ambaji,North Gate,93,0,224
+2025-01-03 14:00:00,Ambaji,North Gate,75,0,190
+2025-01-03 15:00:00,Ambaji,North Gate,74,0,206
+2025-01-03 16:00:00,Ambaji,North Gate,94,0,213
+2025-01-03 17:00:00,Ambaji,North Gate,124,4,239
+2025-01-03 18:00:00,Ambaji,North Gate,149,40,272
+2025-01-03 19:00:00,Ambaji,North Gate,155,33,267
+2025-01-03 20:00:00,Ambaji,North Gate,137,24,257
+2025-01-03 21:00:00,Ambaji,North Gate,105,0,230
+2025-01-03 22:00:00,Ambaji,North Gate,71,0,188
+2025-01-03 23:00:00,Ambaji,North Gate,45,0,164
+2025-01-04 00:00:00,Ambaji,North Gate,30,0,150
+2025-01-04 01:00:00,Ambaji,North Gate,25,0,141
+2025-01-04 02:00:00,Ambaji,North Gate,25,0,142
+2025-01-04 03:00:00,Ambaji,North Gate,31,0,149
+2025-01-04 04:00:00,Ambaji,North Gate,44,0,165
+2025-01-04 05:00:00,Ambaji,North Gate,63,0,181
+2025-01-04 06:00:00,Ambaji,North Gate,89,0,213
+2025-01-04 07:00:00,Ambaji,North Gate,118,0,244
+2025-01-04 08:00:00,Ambaji,North Gate,148,25,276
+2025-01-04 09:00:00,Ambaji,North Gate,173,43,298
+2025-01-04 10:00:00,Ambaji,North Gate,188,65,304
+2025-01-04 11:00:00,Ambaji,North Gate,189,76,302
+2025-01-04 12:00:00,Ambaji,North Gate,174,50,293
+2025-01-04 13:00:00,Ambaji,North Gate,152,29,265
+2025-01-04 14:00:00,Ambaji,North Gate,134,8,256
+2025-01-04 15:00:00,Ambaji,North Gate,133,13,252
+2025-01-04 16:00:00,Ambaji,North Gate,152,34,278
+2025-01-04 17:00:00,Ambaji,North Gate,182,63,300
+2025-01-04 18:00:00,Ambaji,North Gate,205,90,332
+2025-01-04 19:00:00,Ambaji,North Gate,209,80,322
+2025-01-04 20:00:00,Ambaji,North Gate,190,72,319
+2025-01-04 21:00:00,Ambaji,North Gate,155,24,279
+2025-01-04 22:00:00,Ambaji,North Gate,118,0,239
+2025-01-04 23:00:00,Ambaji,North Gate,89,0,205
+2025-01-05 00:00:00,Ambaji,North Gate,71,0,193
+2025-01-05 01:00:00,Ambaji,North Gate,62,0,177
+2025-01-05 02:00:00,Ambaji,North Gate,58,0,185
+2025-01-05 03:00:00,Ambaji,North Gate,60,0,174
+2025-01-05 04:00:00,Ambaji,North Gate,68,0,190
+2025-01-05 05:00:00,Ambaji,North Gate,83,0,207
+2025-01-05 06:00:00,Ambaji,North Gate,104,0,230
+2025-01-05 07:00:00,Ambaji,North Gate,128,7,248
+2025-01-05 08:00:00,Ambaji,North Gate,153,40,276
+2025-01-05 09:00:00,Ambaji,North Gate,173,49,289
+2025-01-05 10:00:00,Ambaji,North Gate,183,64,301
+2025-01-05 11:00:00,Ambaji,North Gate,179,49,299
+2025-01-05 12:00:00,Ambaji,North Gate,159,32,279
+2025-01-05 13:00:00,Ambaji,North Gate,132,10,256
+2025-01-05 14:00:00,Ambaji,North Gate,110,0,220
+2025-01-05 15:00:00,Ambaji,North Gate,104,0,228
+2025-01-05 16:00:00,Ambaji,North Gate,119,1,244
+2025-01-05 17:00:00,Ambaji,North Gate,144,21,266
+2025-01-05 18:00:00,Ambaji,North Gate,164,49,293
+2025-01-05 19:00:00,Ambaji,North Gate,164,47,292
+2025-01-05 20:00:00,Ambaji,North Gate,142,18,259
+2025-01-05 21:00:00,Ambaji,North Gate,104,0,222
+2025-01-05 22:00:00,Ambaji,North Gate,64,0,179
+2025-01-05 23:00:00,Ambaji,North Gate,33,0,154
+2025-01-06 00:00:00,Ambaji,North Gate,13,0,133
+2025-01-06 01:00:00,Ambaji,North Gate,2,0,122
+2025-01-06 02:00:00,Ambaji,North Gate,0,0,117
+2025-01-06 03:00:00,Ambaji,North Gate,0,0,119
+2025-01-06 04:00:00,Ambaji,North Gate,6,0,123
+2025-01-06 05:00:00,Ambaji,North Gate,21,0,142
+2025-01-06 06:00:00,Ambaji,North Gate,42,0,166
+2025-01-06 07:00:00,Ambaji,North Gate,67,0,181
+2025-01-06 08:00:00,Ambaji,North Gate,93,0,221
+2025-01-06 09:00:00,Ambaji,North Gate,114,0,234
+2025-01-06 10:00:00,Ambaji,North Gate,126,7,251
+2025-01-06 11:00:00,Ambaji,North Gate,124,8,248
+2025-01-06 12:00:00,Ambaji,North Gate,106,0,237
+2025-01-06 13:00:00,Ambaji,North Gate,82,0,201
+2025-01-06 14:00:00,Ambaji,North Gate,62,0,184
+2025-01-06 15:00:00,Ambaji,North Gate,59,0,174
+2025-01-06 16:00:00,Ambaji,North Gate,77,0,189
+2025-01-06 17:00:00,Ambaji,North Gate,105,0,219
+2025-01-06 18:00:00,Ambaji,North Gate,128,0,247
+2025-01-06 19:00:00,Ambaji,North Gate,131,17,254
+2025-01-06 20:00:00,Ambaji,North Gate,112,0,224
+2025-01-06 21:00:00,Ambaji,North Gate,77,0,202
+2025-01-06 22:00:00,Ambaji,North Gate,41,0,161
+2025-01-06 23:00:00,Ambaji,North Gate,13,0,126
+2024-12-31 00:00:00,Ambaji,Parking Lot A,0,0,116
+2024-12-31 01:00:00,Ambaji,Parking Lot A,0,0,108
+2024-12-31 02:00:00,Ambaji,Parking Lot A,0,0,105
+2024-12-31 03:00:00,Ambaji,Parking Lot A,0,0,115
+2024-12-31 04:00:00,Ambaji,Parking Lot A,0,0,115
+2024-12-31 05:00:00,Ambaji,Parking Lot A,10,0,130
+2024-12-31 06:00:00,Ambaji,Parking Lot A,33,0,145
+2024-12-31 07:00:00,Ambaji,Parking Lot A,61,0,178
+2024-12-31 08:00:00,Ambaji,Parking Lot A,88,0,200
+2024-12-31 09:00:00,Ambaji,Parking Lot A,111,0,221
+2024-12-31 10:00:00,Ambaji,Parking Lot A,125,8,248
+2024-12-31 11:00:00,Ambaji,Parking Lot A,123,5,251
+2024-12-31 12:00:00,Ambaji,Parking Lot A,107,0,229
+2024-12-31 13:00:00,Ambaji,Parking Lot A,83,0,204
+2024-12-31 14:00:00,Ambaji,Parking Lot A,64,0,190
+2024-12-31 15:00:00,Ambaji,Parking Lot A,62,0,180
+2024-12-31 16:00:00,Ambaji,Parking Lot A,80,0,204
+2024-12-31 17:00:00,Ambaji,Parking Lot A,109,0,229
+2024-12-31 18:00:00,Ambaji,Parking Lot A,132,5,251
+2024-12-31 19:00:00,Ambaji,Parking Lot A,135,8,264
+2024-12-31 20:00:00,Ambaji,Parking Lot A,116,0,237
+2024-12-31 21:00:00,Ambaji,Parking Lot A,81,0,201
+2024-12-31 22:00:00,Ambaji,Parking Lot A,44,0,156
+2024-12-31 23:00:00,Ambaji,Parking Lot A,15,0,137
+2025-01-01 00:00:00,Ambaji,Parking Lot A,0,0,114
+2025-01-01 01:00:00,Ambaji,Parking Lot A,0,0,111
+2025-01-01 02:00:00,Ambaji,Parking Lot A,0,0,111
+2025-01-01 03:00:00,Ambaji,Parking Lot A,0,0,106
+2025-01-01 04:00:00,Ambaji,Parking Lot A,0,0,130
+2025-01-01 05:00:00,Ambaji,Parking Lot A,16,0,143
+2025-01-01 06:00:00,Ambaji,Parking Lot A,39,0,164
+2025-01-01 07:00:00,Ambaji,Parking Lot A,66,0,184
+2025-01-01 08:00:00,Ambaji,Parking Lot A,93,0,208
+2025-01-01 09:00:00,Ambaji,Parking Lot A,116,0,236
+2025-01-01 10:00:00,Ambaji,Parking Lot A,129,17,254
+2025-01-01 11:00:00,Ambaji,Parking Lot A,127,3,244
+2025-01-01 12:00:00,Ambaji,Parking Lot A,111,0,236
+2025-01-01 13:00:00,Ambaji,Parking Lot A,87,0,208
+2025-01-01 14:00:00,Ambaji,Parking Lot A,68,0,189
+2025-01-01 15:00:00,Ambaji,Parking Lot A,65,0,192
+2025-01-01 16:00:00,Ambaji,Parking Lot A,83,0,206
+2025-01-01 17:00:00,Ambaji,Parking Lot A,112,0,236
+2025-01-01 18:00:00,Ambaji,Parking Lot A,135,18,252
+2025-01-01 19:00:00,Ambaji,Parking Lot A,138,16,258
+2025-01-01 20:00:00,Ambaji,Parking Lot A,119,0,240
+2025-01-01 21:00:00,Ambaji,Parking Lot A,84,0,215
+2025-01-01 22:00:00,Ambaji,Parking Lot A,47,0,166
+2025-01-01 23:00:00,Ambaji,Parking Lot A,19,0,137
+2025-01-02 00:00:00,Ambaji,Parking Lot A,1,0,130
+2025-01-02 01:00:00,Ambaji,Parking Lot A,0,0,110
+2025-01-02 02:00:00,Ambaji,Parking Lot A,0,0,108
+2025-01-02 03:00:00,Ambaji,Parking Lot A,0,0,115
+2025-01-02 04:00:00,Ambaji,Parking Lot A,3,0,120
+2025-01-02 05:00:00,Ambaji,Parking Lot A,20,0,144
+2025-01-02 06:00:00,Ambaji,Parking Lot A,43,0,167
+2025-01-02 07:00:00,Ambaji,Parking Lot A,69,0,187
+2025-01-02 08:00:00,Ambaji,Parking Lot A,96,0,212
+2025-01-02 09:00:00,Ambaji,Parking Lot A,118,9,243
+2025-01-02 10:00:00,Ambaji,Parking Lot A,131,6,246
+2025-01-02 11:00:00,Ambaji,Parking Lot A,129,10,252
+2025-01-02 12:00:00,Ambaji,Parking Lot A,112,0,230
+2025-01-02 13:00:00,Ambaji,Parking Lot A,87,0,211
+2025-01-02 14:00:00,Ambaji,Parking Lot A,68,0,186
+2025-01-02 15:00:00,Ambaji,Parking Lot A,65,0,186
+2025-01-02 16:00:00,Ambaji,Parking Lot A,82,0,204
+2025-01-02 17:00:00,Ambaji,Parking Lot A,110,0,222
+2025-01-02 18:00:00,Ambaji,Parking Lot A,132,7,254
+2025-01-02 19:00:00,Ambaji,Parking Lot A,135,18,255
+2025-01-02 20:00:00,Ambaji,Parking Lot A,115,0,245
+2025-01-02 21:00:00,Ambaji,Parking Lot A,80,0,193
+2025-01-02 22:00:00,Ambaji,Parking Lot A,42,0,161
+2025-01-02 23:00:00,Ambaji,Parking Lot A,13,0,142
+2025-01-03 00:00:00,Ambaji,Parking Lot A,0,0,109
+2025-01-03 01:00:00,Ambaji,Parking Lot A,0,0,110
+2025-01-03 02:00:00,Ambaji,Parking Lot A,0,0,105
+2025-01-03 03:00:00,Ambaji,Parking Lot A,0,0,114
+2025-01-03 04:00:00,Ambaji,Parking Lot A,0,0,118
+2025-01-03 05:00:00,Ambaji,Parking Lot A,15,0,141
+2025-01-03 06:00:00,Ambaji,Parking Lot A,38,0,153
+2025-01-03 07:00:00,Ambaji,Parking Lot A,65,0,183
+2025-01-03 08:00:00,Ambaji,Parking Lot A,93,0,214
+2025-01-03 09:00:00,Ambaji,Parking Lot A,116,1,233
+2025-01-03 10:00:00,Ambaji,Parking Lot A,130,7,255
+2025-01-03 11:00:00,Ambaji,Parking Lot A,129,4,257
+2025-01-03 12:00:00,Ambaji,Parking Lot A,114,0,235
+2025-01-03 13:00:00,Ambaji,Parking Lot A,92,0,216
+2025-01-03 14:00:00,Ambaji,Parking Lot A,74,0,201
+2025-01-03 15:00:00,Ambaji,Parking Lot A,73,0,197
+2025-01-03 16:00:00,Ambaji,Parking Lot A,93,0,213
+2025-01-03 17:00:00,Ambaji,Parking Lot A,123,0,248
+2025-01-03 18:00:00,Ambaji,Parking Lot A,148,23,254
+2025-01-03 19:00:00,Ambaji,Parking Lot A,154,37,272
+2025-01-03 20:00:00,Ambaji,Parking Lot A,137,20,254
+2025-01-03 21:00:00,Ambaji,Parking Lot A,104,0,221
+2025-01-03 22:00:00,Ambaji,Parking Lot A,70,0,190
+2025-01-03 23:00:00,Ambaji,Parking Lot A,44,0,166
+2025-01-04 00:00:00,Ambaji,Parking Lot A,29,0,149
+2025-01-04 01:00:00,Ambaji,Parking Lot A,24,0,136
+2025-01-04 02:00:00,Ambaji,Parking Lot A,25,0,145
+2025-01-04 03:00:00,Ambaji,Parking Lot A,31,0,153
+2025-01-04 04:00:00,Ambaji,Parking Lot A,43,0,163
+2025-01-04 05:00:00,Ambaji,Parking Lot A,62,0,183
+2025-01-04 06:00:00,Ambaji,Parking Lot A,88,0,210
+2025-01-04 07:00:00,Ambaji,Parking Lot A,118,0,244
+2025-01-04 08:00:00,Ambaji,Parking Lot A,147,20,265
+2025-01-04 09:00:00,Ambaji,Parking Lot A,172,56,296
+2025-01-04 10:00:00,Ambaji,Parking Lot A,188,65,306
+2025-01-04 11:00:00,Ambaji,Parking Lot A,188,80,306
+2025-01-04 12:00:00,Ambaji,Parking Lot A,174,53,297
+2025-01-04 13:00:00,Ambaji,Parking Lot A,152,30,271
+2025-01-04 14:00:00,Ambaji,Parking Lot A,134,11,258
+2025-01-04 15:00:00,Ambaji,Parking Lot A,133,11,255
+2025-01-04 16:00:00,Ambaji,Parking Lot A,152,25,272
+2025-01-04 17:00:00,Ambaji,Parking Lot A,182,52,302
+2025-01-04 18:00:00,Ambaji,Parking Lot A,205,88,322
+2025-01-04 19:00:00,Ambaji,Parking Lot A,209,80,334
+2025-01-04 20:00:00,Ambaji,Parking Lot A,190,74,306
+2025-01-04 21:00:00,Ambaji,Parking Lot A,155,32,278
+2025-01-04 22:00:00,Ambaji,Parking Lot A,118,1,240
+2025-01-04 23:00:00,Ambaji,Parking Lot A,89,0,217
+2025-01-05 00:00:00,Ambaji,Parking Lot A,71,0,199
+2025-01-05 01:00:00,Ambaji,Parking Lot A,62,0,179
+2025-01-05 02:00:00,Ambaji,Parking Lot A,59,0,182
+2025-01-05 03:00:00,Ambaji,Parking Lot A,60,0,178
+2025-01-05 04:00:00,Ambaji,Parking Lot A,68,0,190
+2025-01-05 05:00:00,Ambaji,Parking Lot A,83,0,205
+2025-01-05 06:00:00,Ambaji,Parking Lot A,104,0,225
+2025-01-05 07:00:00,Ambaji,Parking Lot A,128,15,245
+2025-01-05 08:00:00,Ambaji,Parking Lot A,153,26,274
+2025-01-05 09:00:00,Ambaji,Parking Lot A,173,52,293
+2025-01-05 10:00:00,Ambaji,Parking Lot A,183,60,308
+2025-01-05 11:00:00,Ambaji,Parking Lot A,178,57,297
+2025-01-05 12:00:00,Ambaji,Parking Lot A,159,38,278
+2025-01-05 13:00:00,Ambaji,Parking Lot A,132,21,255
+2025-01-05 14:00:00,Ambaji,Parking Lot A,110,0,232
+2025-01-05 15:00:00,Ambaji,Parking Lot A,104,0,231
+2025-01-05 16:00:00,Ambaji,Parking Lot A,118,0,239
+2025-01-05 17:00:00,Ambaji,Parking Lot A,144,19,268
+2025-01-05 18:00:00,Ambaji,Parking Lot A,164,44,281
+2025-01-05 19:00:00,Ambaji,Parking Lot A,164,37,276
+2025-01-05 20:00:00,Ambaji,Parking Lot A,141,14,255
+2025-01-05 21:00:00,Ambaji,Parking Lot A,104,0,231
+2025-01-05 22:00:00,Ambaji,Parking Lot A,64,0,185
+2025-01-05 23:00:00,Ambaji,Parking Lot A,32,0,162
+2025-01-06 00:00:00,Ambaji,Parking Lot A,12,0,134
+2025-01-06 01:00:00,Ambaji,Parking Lot A,2,0,128
+2025-01-06 02:00:00,Ambaji,Parking Lot A,0,0,121
+2025-01-06 03:00:00,Ambaji,Parking Lot A,0,0,119
+2025-01-06 04:00:00,Ambaji,Parking Lot A,6,0,127
+2025-01-06 05:00:00,Ambaji,Parking Lot A,20,0,137
+2025-01-06 06:00:00,Ambaji,Parking Lot A,42,0,154
+2025-01-06 07:00:00,Ambaji,Parking Lot A,67,0,190
+2025-01-06 08:00:00,Ambaji,Parking Lot A,93,0,214
+2025-01-06 09:00:00,Ambaji,Parking Lot A,114,0,226
+2025-01-06 10:00:00,Ambaji,Parking Lot A,126,5,249
+2025-01-06 11:00:00,Ambaji,Parking Lot A,123,4,242
+2025-01-06 12:00:00,Ambaji,Parking Lot A,106,0,224
+2025-01-06 13:00:00,Ambaji,Parking Lot A,81,0,209
+2025-01-06 14:00:00,Ambaji,Parking Lot A,62,0,185
+2025-01-06 15:00:00,Ambaji,Parking Lot A,59,0,175
+2025-01-06 16:00:00,Ambaji,Parking Lot A,77,0,199
+2025-01-06 17:00:00,Ambaji,Parking Lot A,105,0,233
+2025-01-06 18:00:00,Ambaji,Parking Lot A,128,4,249
+2025-01-06 19:00:00,Ambaji,Parking Lot A,132,6,254
+2025-01-06 20:00:00,Ambaji,Parking Lot A,112,0,214
+2025-01-06 21:00:00,Ambaji,Parking Lot A,78,0,199
+2025-01-06 22:00:00,Ambaji,Parking Lot A,41,0,160
+2025-01-06 23:00:00,Ambaji,Parking Lot A,13,0,136
+2024-12-31 00:00:00,Ambaji,Precinct Center,0,0,333
+2024-12-31 01:00:00,Ambaji,Precinct Center,0,0,295
+2024-12-31 02:00:00,Ambaji,Precinct Center,0,0,295
+2024-12-31 03:00:00,Ambaji,Precinct Center,0,0,315
+2024-12-31 04:00:00,Ambaji,Precinct Center,0,0,357
+2024-12-31 05:00:00,Ambaji,Precinct Center,33,0,371
+2024-12-31 06:00:00,Ambaji,Precinct Center,103,0,473
+2024-12-31 07:00:00,Ambaji,Precinct Center,184,0,557
+2024-12-31 08:00:00,Ambaji,Precinct Center,266,0,628
+2024-12-31 09:00:00,Ambaji,Precinct Center,336,0,680
+2024-12-31 10:00:00,Ambaji,Precinct Center,376,0,748
+2024-12-31 11:00:00,Ambaji,Precinct Center,372,33,734
+2024-12-31 12:00:00,Ambaji,Precinct Center,324,0,657
+2024-12-31 13:00:00,Ambaji,Precinct Center,252,0,645
+2024-12-31 14:00:00,Ambaji,Precinct Center,196,0,547
+2024-12-31 15:00:00,Ambaji,Precinct Center,191,0,563
+2024-12-31 16:00:00,Ambaji,Precinct Center,245,0,652
+2024-12-31 17:00:00,Ambaji,Precinct Center,330,0,698
+2024-12-31 18:00:00,Ambaji,Precinct Center,398,49,752
+2024-12-31 19:00:00,Ambaji,Precinct Center,408,54,782
+2024-12-31 20:00:00,Ambaji,Precinct Center,349,0,695
+2024-12-31 21:00:00,Ambaji,Precinct Center,246,0,600
+2024-12-31 22:00:00,Ambaji,Precinct Center,136,0,498
+2024-12-31 23:00:00,Ambaji,Precinct Center,51,0,408
+2025-01-01 00:00:00,Ambaji,Precinct Center,0,0,353
+2025-01-01 01:00:00,Ambaji,Precinct Center,0,0,341
+2025-01-01 02:00:00,Ambaji,Precinct Center,0,0,352
+2025-01-01 03:00:00,Ambaji,Precinct Center,0,0,341
+2025-01-01 04:00:00,Ambaji,Precinct Center,4,0,368
+2025-01-01 05:00:00,Ambaji,Precinct Center,54,0,435
+2025-01-01 06:00:00,Ambaji,Precinct Center,122,0,483
+2025-01-01 07:00:00,Ambaji,Precinct Center,202,0,539
+2025-01-01 08:00:00,Ambaji,Precinct Center,282,0,650
+2025-01-01 09:00:00,Ambaji,Precinct Center,351,7,708
+2025-01-01 10:00:00,Ambaji,Precinct Center,390,26,744
+2025-01-01 11:00:00,Ambaji,Precinct Center,385,38,781
+2025-01-01 12:00:00,Ambaji,Precinct Center,336,0,710
+2025-01-01 13:00:00,Ambaji,Precinct Center,263,0,620
+2025-01-01 14:00:00,Ambaji,Precinct Center,206,0,581
+2025-01-01 15:00:00,Ambaji,Precinct Center,201,0,560
+2025-01-01 16:00:00,Ambaji,Precinct Center,254,0,616
+2025-01-01 17:00:00,Ambaji,Precinct Center,340,0,699
+2025-01-01 18:00:00,Ambaji,Precinct Center,408,56,774
+2025-01-01 19:00:00,Ambaji,Precinct Center,418,76,802
+2025-01-01 20:00:00,Ambaji,Precinct Center,359,3,719
+2025-01-01 21:00:00,Ambaji,Precinct Center,256,0,627
+2025-01-01 22:00:00,Ambaji,Precinct Center,147,0,513
+2025-01-01 23:00:00,Ambaji,Precinct Center,61,0,424
+2025-01-02 00:00:00,Ambaji,Precinct Center,8,0,360
+2025-01-02 01:00:00,Ambaji,Precinct Center,0,0,318
+2025-01-02 02:00:00,Ambaji,Precinct Center,0,0,316
+2025-01-02 03:00:00,Ambaji,Precinct Center,0,0,352
+2025-01-02 04:00:00,Ambaji,Precinct Center,14,0,368
+2025-01-02 05:00:00,Ambaji,Precinct Center,64,0,456
+2025-01-02 06:00:00,Ambaji,Precinct Center,131,0,503
+2025-01-02 07:00:00,Ambaji,Precinct Center,210,0,583
+2025-01-02 08:00:00,Ambaji,Precinct Center,290,0,668
+2025-01-02 09:00:00,Ambaji,Precinct Center,357,0,714
+2025-01-02 10:00:00,Ambaji,Precinct Center,395,30,752
+2025-01-02 11:00:00,Ambaji,Precinct Center,389,34,737
+2025-01-02 12:00:00,Ambaji,Precinct Center,337,0,724
+2025-01-02 13:00:00,Ambaji,Precinct Center,263,0,619
+2025-01-02 14:00:00,Ambaji,Precinct Center,205,0,580
+2025-01-02 15:00:00,Ambaji,Precinct Center,197,0,547
+2025-01-02 16:00:00,Ambaji,Precinct Center,249,0,593
+2025-01-02 17:00:00,Ambaji,Precinct Center,332,0,639
+2025-01-02 18:00:00,Ambaji,Precinct Center,399,30,752
+2025-01-02 19:00:00,Ambaji,Precinct Center,406,60,795
+2025-01-02 20:00:00,Ambaji,Precinct Center,346,0,673
+2025-01-02 21:00:00,Ambaji,Precinct Center,241,0,587
+2025-01-02 22:00:00,Ambaji,Precinct Center,131,0,496
+2025-01-02 23:00:00,Ambaji,Precinct Center,44,0,398
+2025-01-03 00:00:00,Ambaji,Precinct Center,0,0,349
+2025-01-03 01:00:00,Ambaji,Precinct Center,0,0,324
+2025-01-03 02:00:00,Ambaji,Precinct Center,0,0,317
+2025-01-03 03:00:00,Ambaji,Precinct Center,0,0,332
+2025-01-03 04:00:00,Ambaji,Precinct Center,0,0,361
+2025-01-03 05:00:00,Ambaji,Precinct Center,47,0,379
+2025-01-03 06:00:00,Ambaji,Precinct Center,116,0,485
+2025-01-03 07:00:00,Ambaji,Precinct Center,197,0,551
+2025-01-03 08:00:00,Ambaji,Precinct Center,280,0,618
+2025-01-03 09:00:00,Ambaji,Precinct Center,350,0,698
+2025-01-03 10:00:00,Ambaji,Precinct Center,392,36,741
+2025-01-03 11:00:00,Ambaji,Precinct Center,391,44,772
+2025-01-03 12:00:00,Ambaji,Precinct Center,345,0,735
+2025-01-03 13:00:00,Ambaji,Precinct Center,276,0,655
+2025-01-03 14:00:00,Ambaji,Precinct Center,224,0,630
+2025-01-03 15:00:00,Ambaji,Precinct Center,223,0,602
+2025-01-03 16:00:00,Ambaji,Precinct Center,282,0,636
+2025-01-03 17:00:00,Ambaji,Precinct Center,373,11,740
+2025-01-03 18:00:00,Ambaji,Precinct Center,448,55,810
+2025-01-03 19:00:00,Ambaji,Precinct Center,464,106,807
+2025-01-03 20:00:00,Ambaji,Precinct Center,412,34,785
+2025-01-03 21:00:00,Ambaji,Precinct Center,317,0,676
+2025-01-03 22:00:00,Ambaji,Precinct Center,215,0,585
+2025-01-03 23:00:00,Ambaji,Precinct Center,137,0,509
+2025-01-04 00:00:00,Ambaji,Precinct Center,93,0,481
+2025-01-04 01:00:00,Ambaji,Precinct Center,76,0,423
+2025-01-04 02:00:00,Ambaji,Precinct Center,78,0,458
+2025-01-04 03:00:00,Ambaji,Precinct Center,96,0,493
+2025-01-04 04:00:00,Ambaji,Precinct Center,134,0,502
+2025-01-04 05:00:00,Ambaji,Precinct Center,192,0,577
+2025-01-04 06:00:00,Ambaji,Precinct Center,269,0,625
+2025-01-04 07:00:00,Ambaji,Precinct Center,356,0,705
+2025-01-04 08:00:00,Ambaji,Precinct Center,445,73,835
+2025-01-04 09:00:00,Ambaji,Precinct Center,521,146,843
+2025-01-04 10:00:00,Ambaji,Precinct Center,567,220,911
+2025-01-04 11:00:00,Ambaji,Precinct Center,568,202,919
+2025-01-04 12:00:00,Ambaji,Precinct Center,525,159,907
+2025-01-04 13:00:00,Ambaji,Precinct Center,458,81,825
+2025-01-04 14:00:00,Ambaji,Precinct Center,406,55,762
+2025-01-04 15:00:00,Ambaji,Precinct Center,405,51,787
+2025-01-04 16:00:00,Ambaji,Precinct Center,462,77,826
+2025-01-04 17:00:00,Ambaji,Precinct Center,550,192,887
+2025-01-04 18:00:00,Ambaji,Precinct Center,620,247,965
+2025-01-04 19:00:00,Ambaji,Precinct Center,631,289,998
+2025-01-04 20:00:00,Ambaji,Precinct Center,573,218,956
+2025-01-04 21:00:00,Ambaji,Precinct Center,470,103,829
+2025-01-04 22:00:00,Ambaji,Precinct Center,360,3,733
+2025-01-04 23:00:00,Ambaji,Precinct Center,273,0,644
+2025-01-05 00:00:00,Ambaji,Precinct Center,218,0,580
+2025-01-05 01:00:00,Ambaji,Precinct Center,190,0,524
+2025-01-05 02:00:00,Ambaji,Precinct Center,180,0,523
+2025-01-05 03:00:00,Ambaji,Precinct Center,185,0,574
+2025-01-05 04:00:00,Ambaji,Precinct Center,209,0,595
+2025-01-05 05:00:00,Ambaji,Precinct Center,254,0,636
+2025-01-05 06:00:00,Ambaji,Precinct Center,316,0,685
+2025-01-05 07:00:00,Ambaji,Precinct Center,388,16,742
+2025-01-05 08:00:00,Ambaji,Precinct Center,461,103,808
+2025-01-05 09:00:00,Ambaji,Precinct Center,522,163,860
+2025-01-05 10:00:00,Ambaji,Precinct Center,553,194,927
+2025-01-05 11:00:00,Ambaji,Precinct Center,539,167,891
+2025-01-05 12:00:00,Ambaji,Precinct Center,481,139,854
+2025-01-05 13:00:00,Ambaji,Precinct Center,399,23,748
+2025-01-05 14:00:00,Ambaji,Precinct Center,333,0,695
+2025-01-05 15:00:00,Ambaji,Precinct Center,317,0,676
+2025-01-05 16:00:00,Ambaji,Precinct Center,361,15,714
+2025-01-05 17:00:00,Ambaji,Precinct Center,437,59,802
+2025-01-05 18:00:00,Ambaji,Precinct Center,495,137,851
+2025-01-05 19:00:00,Ambaji,Precinct Center,495,135,847
+2025-01-05 20:00:00,Ambaji,Precinct Center,428,50,792
+2025-01-05 21:00:00,Ambaji,Precinct Center,315,0,675
+2025-01-05 22:00:00,Ambaji,Precinct Center,197,0,567
+2025-01-05 23:00:00,Ambaji,Precinct Center,103,0,467
+2025-01-06 00:00:00,Ambaji,Precinct Center,42,0,424
+2025-01-06 01:00:00,Ambaji,Precinct Center,9,0,385
+2025-01-06 02:00:00,Ambaji,Precinct Center,0,0,349
+2025-01-06 03:00:00,Ambaji,Precinct Center,0,0,400
+2025-01-06 04:00:00,Ambaji,Precinct Center,22,0,377
+2025-01-06 05:00:00,Ambaji,Precinct Center,66,0,424
+2025-01-06 06:00:00,Ambaji,Precinct Center,129,0,519
+2025-01-06 07:00:00,Ambaji,Precinct Center,204,0,568
+2025-01-06 08:00:00,Ambaji,Precinct Center,280,0,656
+2025-01-06 09:00:00,Ambaji,Precinct Center,345,0,735
+2025-01-06 10:00:00,Ambaji,Precinct Center,381,20,746
+2025-01-06 11:00:00,Ambaji,Precinct Center,373,23,719
+2025-01-06 12:00:00,Ambaji,Precinct Center,321,0,695
+2025-01-06 13:00:00,Ambaji,Precinct Center,247,0,623
+2025-01-06 14:00:00,Ambaji,Precinct Center,189,0,535
+2025-01-06 15:00:00,Ambaji,Precinct Center,182,0,558
+2025-01-06 16:00:00,Ambaji,Precinct Center,235,0,584
+2025-01-06 17:00:00,Ambaji,Precinct Center,319,0,668
+2025-01-06 18:00:00,Ambaji,Precinct Center,387,23,750
+2025-01-06 19:00:00,Ambaji,Precinct Center,397,47,765
+2025-01-06 20:00:00,Ambaji,Precinct Center,339,0,716
+2025-01-06 21:00:00,Ambaji,Precinct Center,237,0,598
+2025-01-06 22:00:00,Ambaji,Precinct Center,128,0,490
+2025-01-06 23:00:00,Ambaji,Precinct Center,44,0,429
+2024-12-31 00:00:00,Dwarka,Main Gate,0,0,196
+2024-12-31 01:00:00,Dwarka,Main Gate,0,0,152
+2024-12-31 02:00:00,Dwarka,Main Gate,0,0,145
+2024-12-31 03:00:00,Dwarka,Main Gate,0,0,175
+2024-12-31 04:00:00,Dwarka,Main Gate,0,0,201
+2024-12-31 05:00:00,Dwarka,Main Gate,48,0,256
+2024-12-31 06:00:00,Dwarka,Main Gate,128,0,332
+2024-12-31 07:00:00,Dwarka,Main Gate,220,5,437
+2024-12-31 08:00:00,Dwarka,Main Gate,313,104,536
+2024-12-31 09:00:00,Dwarka,Main Gate,391,182,605
+2024-12-31 10:00:00,Dwarka,Main Gate,437,239,651
+2024-12-31 11:00:00,Dwarka,Main Gate,432,226,629
+2024-12-31 12:00:00,Dwarka,Main Gate,373,167,576
+2024-12-31 13:00:00,Dwarka,Main Gate,284,71,493
+2024-12-31 14:00:00,Dwarka,Main Gate,211,0,412
+2024-12-31 15:00:00,Dwarka,Main Gate,199,0,410
+2024-12-31 16:00:00,Dwarka,Main Gate,259,57,466
+2024-12-31 17:00:00,Dwarka,Main Gate,360,144,568
+2024-12-31 18:00:00,Dwarka,Main Gate,442,240,639
+2024-12-31 19:00:00,Dwarka,Main Gate,453,232,670
+2024-12-31 20:00:00,Dwarka,Main Gate,380,185,609
+2024-12-31 21:00:00,Dwarka,Main Gate,254,52,474
+2024-12-31 22:00:00,Dwarka,Main Gate,120,0,322
+2024-12-31 23:00:00,Dwarka,Main Gate,18,0,213
+2025-01-01 00:00:00,Dwarka,Main Gate,0,0,155
+2025-01-01 01:00:00,Dwarka,Main Gate,0,0,127
+2025-01-01 02:00:00,Dwarka,Main Gate,0,0,114
+2025-01-01 03:00:00,Dwarka,Main Gate,0,0,153
+2025-01-01 04:00:00,Dwarka,Main Gate,0,0,165
+2025-01-01 05:00:00,Dwarka,Main Gate,16,0,235
+2025-01-01 06:00:00,Dwarka,Main Gate,95,0,314
+2025-01-01 07:00:00,Dwarka,Main Gate,187,0,391
+2025-01-01 08:00:00,Dwarka,Main Gate,279,71,476
+2025-01-01 09:00:00,Dwarka,Main Gate,357,158,576
+2025-01-01 10:00:00,Dwarka,Main Gate,403,200,624
+2025-01-01 11:00:00,Dwarka,Main Gate,398,198,601
+2025-01-01 12:00:00,Dwarka,Main Gate,339,123,540
+2025-01-01 13:00:00,Dwarka,Main Gate,251,35,479
+2025-01-01 14:00:00,Dwarka,Main Gate,179,0,377
+2025-01-01 15:00:00,Dwarka,Main Gate,167,0,374
+2025-01-01 16:00:00,Dwarka,Main Gate,229,19,426
+2025-01-01 17:00:00,Dwarka,Main Gate,331,103,526
+2025-01-01 18:00:00,Dwarka,Main Gate,414,205,616
+2025-01-01 19:00:00,Dwarka,Main Gate,426,210,639
+2025-01-01 20:00:00,Dwarka,Main Gate,355,132,559
+2025-01-01 21:00:00,Dwarka,Main Gate,230,25,438
+2025-01-01 22:00:00,Dwarka,Main Gate,98,0,304
+2025-01-01 23:00:00,Dwarka,Main Gate,0,0,206
+2025-01-02 00:00:00,Dwarka,Main Gate,0,0,139
+2025-01-02 01:00:00,Dwarka,Main Gate,0,0,120
+2025-01-02 02:00:00,Dwarka,Main Gate,0,0,89
+2025-01-02 03:00:00,Dwarka,Main Gate,0,0,128
+2025-01-02 04:00:00,Dwarka,Main Gate,0,0,149
+2025-01-02 05:00:00,Dwarka,Main Gate,4,0,201
+2025-01-02 06:00:00,Dwarka,Main Gate,85,0,296
+2025-01-02 07:00:00,Dwarka,Main Gate,177,0,391
+2025-01-02 08:00:00,Dwarka,Main Gate,270,75,475
+2025-01-02 09:00:00,Dwarka,Main Gate,349,138,546
+2025-01-02 10:00:00,Dwarka,Main Gate,395,175,605
+2025-01-02 11:00:00,Dwarka,Main Gate,390,187,582
+2025-01-02 12:00:00,Dwarka,Main Gate,332,126,542
+2025-01-02 13:00:00,Dwarka,Main Gate,244,24,452
+2025-01-02 14:00:00,Dwarka,Main Gate,172,0,384
+2025-01-02 15:00:00,Dwarka,Main Gate,160,0,361
+2025-01-02 16:00:00,Dwarka,Main Gate,221,2,428
+2025-01-02 17:00:00,Dwarka,Main Gate,323,113,536
+2025-01-02 18:00:00,Dwarka,Main Gate,405,185,627
+2025-01-02 19:00:00,Dwarka,Main Gate,417,209,611
+2025-01-02 20:00:00,Dwarka,Main Gate,345,140,566
+2025-01-02 21:00:00,Dwarka,Main Gate,219,2,434
+2025-01-02 22:00:00,Dwarka,Main Gate,87,0,303
+2025-01-02 23:00:00,Dwarka,Main Gate,0,0,195
+2025-01-03 00:00:00,Dwarka,Main Gate,0,0,141
+2025-01-03 01:00:00,Dwarka,Main Gate,0,0,113
+2025-01-03 02:00:00,Dwarka,Main Gate,0,0,93
+2025-01-03 03:00:00,Dwarka,Main Gate,0,0,113
+2025-01-03 04:00:00,Dwarka,Main Gate,0,0,148
+2025-01-03 05:00:00,Dwarka,Main Gate,0,0,203
+2025-01-03 06:00:00,Dwarka,Main Gate,74,0,289
+2025-01-03 07:00:00,Dwarka,Main Gate,167,0,370
+2025-01-03 08:00:00,Dwarka,Main Gate,262,38,466
+2025-01-03 09:00:00,Dwarka,Main Gate,342,137,547
+2025-01-03 10:00:00,Dwarka,Main Gate,390,188,596
+2025-01-03 11:00:00,Dwarka,Main Gate,388,186,588
+2025-01-03 12:00:00,Dwarka,Main Gate,333,107,543
+2025-01-03 13:00:00,Dwarka,Main Gate,247,39,463
+2025-01-03 14:00:00,Dwarka,Main Gate,179,0,391
+2025-01-03 15:00:00,Dwarka,Main Gate,171,0,383
+2025-01-03 16:00:00,Dwarka,Main Gate,236,38,452
+2025-01-03 17:00:00,Dwarka,Main Gate,342,141,558
+2025-01-03 18:00:00,Dwarka,Main Gate,429,205,626
+2025-01-03 19:00:00,Dwarka,Main Gate,446,230,650
+2025-01-03 20:00:00,Dwarka,Main Gate,380,181,596
+2025-01-03 21:00:00,Dwarka,Main Gate,259,47,459
+2025-01-03 22:00:00,Dwarka,Main Gate,132,0,343
+2025-01-03 23:00:00,Dwarka,Main Gate,36,0,248
+2025-01-04 00:00:00,Dwarka,Main Gate,0,0,204
+2025-01-04 01:00:00,Dwarka,Main Gate,0,0,175
+2025-01-04 02:00:00,Dwarka,Main Gate,0,0,152
+2025-01-04 03:00:00,Dwarka,Main Gate,0,0,191
+2025-01-04 04:00:00,Dwarka,Main Gate,12,0,231
+2025-01-04 05:00:00,Dwarka,Main Gate,77,0,299
+2025-01-04 06:00:00,Dwarka,Main Gate,163,0,379
+2025-01-04 07:00:00,Dwarka,Main Gate,262,61,457
+2025-01-04 08:00:00,Dwarka,Main Gate,360,148,563
+2025-01-04 09:00:00,Dwarka,Main Gate,445,227,658
+2025-01-04 10:00:00,Dwarka,Main Gate,497,283,711
+2025-01-04 11:00:00,Dwarka,Main Gate,498,291,701
+2025-01-04 12:00:00,Dwarka,Main Gate,445,235,653
+2025-01-04 13:00:00,Dwarka,Main Gate,361,156,569
+2025-01-04 14:00:00,Dwarka,Main Gate,294,92,519
+2025-01-04 15:00:00,Dwarka,Main Gate,287,80,495
+2025-01-04 16:00:00,Dwarka,Main Gate,352,132,566
+2025-01-04 17:00:00,Dwarka,Main Gate,458,254,661
+2025-01-04 18:00:00,Dwarka,Main Gate,544,324,747
+2025-01-04 19:00:00,Dwarka,Main Gate,559,345,769
+2025-01-04 20:00:00,Dwarka,Main Gate,490,290,711
+2025-01-04 21:00:00,Dwarka,Main Gate,366,155,582
+2025-01-04 22:00:00,Dwarka,Main Gate,236,40,437
+2025-01-04 23:00:00,Dwarka,Main Gate,135,0,351
+2025-01-05 00:00:00,Dwarka,Main Gate,75,0,290
+2025-01-05 01:00:00,Dwarka,Main Gate,46,0,245
+2025-01-05 02:00:00,Dwarka,Main Gate,38,0,238
+2025-01-05 03:00:00,Dwarka,Main Gate,48,0,255
+2025-01-05 04:00:00,Dwarka,Main Gate,80,0,294
+2025-01-05 05:00:00,Dwarka,Main Gate,138,0,348
+2025-01-05 06:00:00,Dwarka,Main Gate,216,15,429
+2025-01-05 07:00:00,Dwarka,Main Gate,307,93,518
+2025-01-05 08:00:00,Dwarka,Main Gate,397,180,595
+2025-01-05 09:00:00,Dwarka,Main Gate,473,282,667
+2025-01-05 10:00:00,Dwarka,Main Gate,516,321,728
+2025-01-05 11:00:00,Dwarka,Main Gate,508,307,719
+2025-01-05 12:00:00,Dwarka,Main Gate,447,241,657
+2025-01-05 13:00:00,Dwarka,Main Gate,355,165,568
+2025-01-05 14:00:00,Dwarka,Main Gate,279,90,507
+2025-01-05 15:00:00,Dwarka,Main Gate,264,60,469
+2025-01-05 16:00:00,Dwarka,Main Gate,321,124,524
+2025-01-05 17:00:00,Dwarka,Main Gate,419,210,629
+2025-01-05 18:00:00,Dwarka,Main Gate,498,296,698
+2025-01-05 19:00:00,Dwarka,Main Gate,506,285,706
+2025-01-05 20:00:00,Dwarka,Main Gate,431,219,644
+2025-01-05 21:00:00,Dwarka,Main Gate,301,98,508
+2025-01-05 22:00:00,Dwarka,Main Gate,165,0,371
+2025-01-05 23:00:00,Dwarka,Main Gate,60,0,251
+2025-01-06 00:00:00,Dwarka,Main Gate,0,0,198
+2025-01-06 01:00:00,Dwarka,Main Gate,0,0,166
+2025-01-06 02:00:00,Dwarka,Main Gate,0,0,146
+2025-01-06 03:00:00,Dwarka,Main Gate,0,0,174
+2025-01-06 04:00:00,Dwarka,Main Gate,0,0,199
+2025-01-06 05:00:00,Dwarka,Main Gate,46,0,245
+2025-01-06 06:00:00,Dwarka,Main Gate,125,0,329
+2025-01-06 07:00:00,Dwarka,Main Gate,215,12,426
+2025-01-06 08:00:00,Dwarka,Main Gate,306,101,521
+2025-01-06 09:00:00,Dwarka,Main Gate,383,177,591
+2025-01-06 10:00:00,Dwarka,Main Gate,428,213,626
+2025-01-06 11:00:00,Dwarka,Main Gate,422,209,638
+2025-01-06 12:00:00,Dwarka,Main Gate,363,146,580
+2025-01-06 13:00:00,Dwarka,Main Gate,274,69,496
+2025-01-06 14:00:00,Dwarka,Main Gate,201,0,413
+2025-01-06 15:00:00,Dwarka,Main Gate,189,0,400
+2025-01-06 16:00:00,Dwarka,Main Gate,251,46,455
+2025-01-06 17:00:00,Dwarka,Main Gate,353,152,565
+2025-01-06 18:00:00,Dwarka,Main Gate,436,226,637
+2025-01-06 19:00:00,Dwarka,Main Gate,448,232,664
+2025-01-06 20:00:00,Dwarka,Main Gate,377,163,599
+2025-01-06 21:00:00,Dwarka,Main Gate,251,36,462
+2025-01-06 22:00:00,Dwarka,Main Gate,120,0,315
+2025-01-06 23:00:00,Dwarka,Main Gate,18,0,226
+2024-12-31 00:00:00,Dwarka,North Gate,0,0,36
+2024-12-31 01:00:00,Dwarka,North Gate,0,0,30
+2024-12-31 02:00:00,Dwarka,North Gate,0,0,30
+2024-12-31 03:00:00,Dwarka,North Gate,0,0,30
+2024-12-31 04:00:00,Dwarka,North Gate,0,0,36
+2024-12-31 05:00:00,Dwarka,North Gate,8,0,51
+2024-12-31 06:00:00,Dwarka,North Gate,24,0,67
+2024-12-31 07:00:00,Dwarka,North Gate,42,0,84
+2024-12-31 08:00:00,Dwarka,North Gate,60,19,105
+2024-12-31 09:00:00,Dwarka,North Gate,76,34,118
+2024-12-31 10:00:00,Dwarka,North Gate,85,44,126
+2024-12-31 11:00:00,Dwarka,North Gate,84,47,124
+2024-12-31 12:00:00,Dwarka,North Gate,73,31,116
+2024-12-31 13:00:00,Dwarka,North Gate,55,13,98
+2024-12-31 14:00:00,Dwarka,North Gate,41,0,83
+2024-12-31 15:00:00,Dwarka,North Gate,38,0,78
+2024-12-31 16:00:00,Dwarka,North Gate,50,10,90
+2024-12-31 17:00:00,Dwarka,North Gate,70,27,114
+2024-12-31 18:00:00,Dwarka,North Gate,86,43,128
+2024-12-31 19:00:00,Dwarka,North Gate,88,49,129
+2024-12-31 20:00:00,Dwarka,North Gate,74,35,112
+2024-12-31 21:00:00,Dwarka,North Gate,49,11,94
+2024-12-31 22:00:00,Dwarka,North Gate,22,0,62
+2024-12-31 23:00:00,Dwarka,North Gate,2,0,43
+2025-01-01 00:00:00,Dwarka,North Gate,0,0,31
+2025-01-01 01:00:00,Dwarka,North Gate,0,0,25
+2025-01-01 02:00:00,Dwarka,North Gate,0,0,23
+2025-01-01 03:00:00,Dwarka,North Gate,0,0,25
+2025-01-01 04:00:00,Dwarka,North Gate,0,0,31
+2025-01-01 05:00:00,Dwarka,North Gate,2,0,39
+2025-01-01 06:00:00,Dwarka,North Gate,17,0,59
+2025-01-01 07:00:00,Dwarka,North Gate,35,0,79
+2025-01-01 08:00:00,Dwarka,North Gate,54,15,96
+2025-01-01 09:00:00,Dwarka,North Gate,69,26,111
+2025-01-01 10:00:00,Dwarka,North Gate,79,36,118
+2025-01-01 11:00:00,Dwarka,North Gate,78,40,118
+2025-01-01 12:00:00,Dwarka,North Gate,66,24,107
+2025-01-01 13:00:00,Dwarka,North Gate,49,7,88
+2025-01-01 14:00:00,Dwarka,North Gate,34,0,76
+2025-01-01 15:00:00,Dwarka,North Gate,32,0,74
+2025-01-01 16:00:00,Dwarka,North Gate,44,1,88
+2025-01-01 17:00:00,Dwarka,North Gate,64,21,104
+2025-01-01 18:00:00,Dwarka,North Gate,81,39,119
+2025-01-01 19:00:00,Dwarka,North Gate,83,42,125
+2025-01-01 20:00:00,Dwarka,North Gate,69,30,110
+2025-01-01 21:00:00,Dwarka,North Gate,44,2,86
+2025-01-01 22:00:00,Dwarka,North Gate,18,0,60
+2025-01-01 23:00:00,Dwarka,North Gate,0,0,39
+2025-01-02 00:00:00,Dwarka,North Gate,0,0,25
+2025-01-02 01:00:00,Dwarka,North Gate,0,0,20
+2025-01-02 02:00:00,Dwarka,North Gate,0,0,18
+2025-01-02 03:00:00,Dwarka,North Gate,0,0,23
+2025-01-02 04:00:00,Dwarka,North Gate,0,0,28
+2025-01-02 05:00:00,Dwarka,North Gate,0,0,37
+2025-01-02 06:00:00,Dwarka,North Gate,15,0,54
+2025-01-02 07:00:00,Dwarka,North Gate,33,0,78
+2025-01-02 08:00:00,Dwarka,North Gate,52,10,96
+2025-01-02 09:00:00,Dwarka,North Gate,68,25,108
+2025-01-02 10:00:00,Dwarka,North Gate,77,35,118
+2025-01-02 11:00:00,Dwarka,North Gate,76,33,116
+2025-01-02 12:00:00,Dwarka,North Gate,65,24,108
+2025-01-02 13:00:00,Dwarka,North Gate,47,6,90
+2025-01-02 14:00:00,Dwarka,North Gate,33,0,76
+2025-01-02 15:00:00,Dwarka,North Gate,30,0,71
+2025-01-02 16:00:00,Dwarka,North Gate,42,2,81
+2025-01-02 17:00:00,Dwarka,North Gate,63,20,105
+2025-01-02 18:00:00,Dwarka,North Gate,79,37,118
+2025-01-02 19:00:00,Dwarka,North Gate,81,36,122
+2025-01-02 20:00:00,Dwarka,North Gate,67,25,110
+2025-01-02 21:00:00,Dwarka,North Gate,42,2,83
+2025-01-02 22:00:00,Dwarka,North Gate,16,0,59
+2025-01-02 23:00:00,Dwarka,North Gate,0,0,37
+2025-01-03 00:00:00,Dwarka,North Gate,0,0,24
+2025-01-03 01:00:00,Dwarka,North Gate,0,0,17
+2025-01-03 02:00:00,Dwarka,North Gate,0,0,17
+2025-01-03 03:00:00,Dwarka,North Gate,0,0,15
+2025-01-03 04:00:00,Dwarka,North Gate,0,0,28
+2025-01-03 05:00:00,Dwarka,North Gate,0,0,37
+2025-01-03 06:00:00,Dwarka,North Gate,13,0,55
+2025-01-03 07:00:00,Dwarka,North Gate,31,0,75
+2025-01-03 08:00:00,Dwarka,North Gate,50,7,93
+2025-01-03 09:00:00,Dwarka,North Gate,66,20,108
+2025-01-03 10:00:00,Dwarka,North Gate,76,35,118
+2025-01-03 11:00:00,Dwarka,North Gate,76,33,118
+2025-01-03 12:00:00,Dwarka,North Gate,65,26,109
+2025-01-03 13:00:00,Dwarka,North Gate,48,6,90
+2025-01-03 14:00:00,Dwarka,North Gate,34,0,73
+2025-01-03 15:00:00,Dwarka,North Gate,32,0,74
+2025-01-03 16:00:00,Dwarka,North Gate,45,4,87
+2025-01-03 17:00:00,Dwarka,North Gate,66,28,107
+2025-01-03 18:00:00,Dwarka,North Gate,84,42,127
+2025-01-03 19:00:00,Dwarka,North Gate,87,48,129
+2025-01-03 20:00:00,Dwarka,North Gate,74,34,116
+2025-01-03 21:00:00,Dwarka,North Gate,50,10,89
+2025-01-03 22:00:00,Dwarka,North Gate,25,0,64
+2025-01-03 23:00:00,Dwarka,North Gate,5,0,47
+2025-01-04 00:00:00,Dwarka,North Gate,0,0,40
+2025-01-04 01:00:00,Dwarka,North Gate,0,0,34
+2025-01-04 02:00:00,Dwarka,North Gate,0,0,29
+2025-01-04 03:00:00,Dwarka,North Gate,0,0,34
+2025-01-04 04:00:00,Dwarka,North Gate,0,0,42
+2025-01-04 05:00:00,Dwarka,North Gate,13,0,54
+2025-01-04 06:00:00,Dwarka,North Gate,30,0,70
+2025-01-04 07:00:00,Dwarka,North Gate,50,7,92
+2025-01-04 08:00:00,Dwarka,North Gate,69,30,110
+2025-01-04 09:00:00,Dwarka,North Gate,86,47,126
+2025-01-04 10:00:00,Dwarka,North Gate,97,54,136
+2025-01-04 11:00:00,Dwarka,North Gate,97,52,136
+2025-01-04 12:00:00,Dwarka,North Gate,87,47,129
+2025-01-04 13:00:00,Dwarka,North Gate,70,29,110
+2025-01-04 14:00:00,Dwarka,North Gate,57,17,97
+2025-01-04 15:00:00,Dwarka,North Gate,55,14,95
+2025-01-04 16:00:00,Dwarka,North Gate,68,27,110
+2025-01-04 17:00:00,Dwarka,North Gate,89,47,131
+2025-01-04 18:00:00,Dwarka,North Gate,106,68,145
+2025-01-04 19:00:00,Dwarka,North Gate,109,64,151
+2025-01-04 20:00:00,Dwarka,North Gate,95,55,136
+2025-01-04 21:00:00,Dwarka,North Gate,71,33,110
+2025-01-04 22:00:00,Dwarka,North Gate,45,2,84
+2025-01-04 23:00:00,Dwarka,North Gate,25,0,65
+2025-01-05 00:00:00,Dwarka,North Gate,13,0,53
+2025-01-05 01:00:00,Dwarka,North Gate,7,0,52
+2025-01-05 02:00:00,Dwarka,North Gate,5,0,50
+2025-01-05 03:00:00,Dwarka,North Gate,7,0,48
+2025-01-05 04:00:00,Dwarka,North Gate,14,0,52
+2025-01-05 05:00:00,Dwarka,North Gate,25,0,67
+2025-01-05 06:00:00,Dwarka,North Gate,41,0,85
+2025-01-05 07:00:00,Dwarka,North Gate,59,14,101
+2025-01-05 08:00:00,Dwarka,North Gate,77,34,116
+2025-01-05 09:00:00,Dwarka,North Gate,92,52,131
+2025-01-05 10:00:00,Dwarka,North Gate,101,58,144
+2025-01-05 11:00:00,Dwarka,North Gate,99,58,142
+2025-01-05 12:00:00,Dwarka,North Gate,87,44,128
+2025-01-05 13:00:00,Dwarka,North Gate,69,29,108
+2025-01-05 14:00:00,Dwarka,North Gate,54,12,96
+2025-01-05 15:00:00,Dwarka,North Gate,51,9,90
+2025-01-05 16:00:00,Dwarka,North Gate,62,19,103
+2025-01-05 17:00:00,Dwarka,North Gate,81,38,119
+2025-01-05 18:00:00,Dwarka,North Gate,97,57,141
+2025-01-05 19:00:00,Dwarka,North Gate,99,56,138
+2025-01-05 20:00:00,Dwarka,North Gate,84,41,124
+2025-01-05 21:00:00,Dwarka,North Gate,58,15,100
+2025-01-05 22:00:00,Dwarka,North Gate,31,0,74
+2025-01-05 23:00:00,Dwarka,North Gate,10,0,54
+2025-01-06 00:00:00,Dwarka,North Gate,0,0,36
+2025-01-06 01:00:00,Dwarka,North Gate,0,0,30
+2025-01-06 02:00:00,Dwarka,North Gate,0,0,30
+2025-01-06 03:00:00,Dwarka,North Gate,0,0,29
+2025-01-06 04:00:00,Dwarka,North Gate,0,0,36
+2025-01-06 05:00:00,Dwarka,North Gate,7,0,48
+2025-01-06 06:00:00,Dwarka,North Gate,23,0,67
+2025-01-06 07:00:00,Dwarka,North Gate,41,0,81
+2025-01-06 08:00:00,Dwarka,North Gate,59,17,100
+2025-01-06 09:00:00,Dwarka,North Gate,74,31,114
+2025-01-06 10:00:00,Dwarka,North Gate,83,43,126
+2025-01-06 11:00:00,Dwarka,North Gate,82,40,122
+2025-01-06 12:00:00,Dwarka,North Gate,71,27,113
+2025-01-06 13:00:00,Dwarka,North Gate,53,11,95
+2025-01-06 14:00:00,Dwarka,North Gate,38,0,80
+2025-01-06 15:00:00,Dwarka,North Gate,36,0,77
+2025-01-06 16:00:00,Dwarka,North Gate,48,7,88
+2025-01-06 17:00:00,Dwarka,North Gate,68,27,108
+2025-01-06 18:00:00,Dwarka,North Gate,85,40,125
+2025-01-06 19:00:00,Dwarka,North Gate,87,45,127
+2025-01-06 20:00:00,Dwarka,North Gate,73,30,115
+2025-01-06 21:00:00,Dwarka,North Gate,48,9,92
+2025-01-06 22:00:00,Dwarka,North Gate,22,0,62
+2025-01-06 23:00:00,Dwarka,North Gate,2,0,41
+2024-12-31 00:00:00,Dwarka,Parking Lot A,0,0,35
+2024-12-31 01:00:00,Dwarka,Parking Lot A,0,0,30
+2024-12-31 02:00:00,Dwarka,Parking Lot A,0,0,29
+2024-12-31 03:00:00,Dwarka,Parking Lot A,0,0,30
+2024-12-31 04:00:00,Dwarka,Parking Lot A,0,0,40
+2024-12-31 05:00:00,Dwarka,Parking Lot A,8,0,50
+2024-12-31 06:00:00,Dwarka,Parking Lot A,24,0,68
+2024-12-31 07:00:00,Dwarka,Parking Lot A,43,0,85
+2024-12-31 08:00:00,Dwarka,Parking Lot A,61,24,102
+2024-12-31 09:00:00,Dwarka,Parking Lot A,77,36,116
+2024-12-31 10:00:00,Dwarka,Parking Lot A,86,47,128
+2024-12-31 11:00:00,Dwarka,Parking Lot A,85,40,126
+2024-12-31 12:00:00,Dwarka,Parking Lot A,74,34,114
+2024-12-31 13:00:00,Dwarka,Parking Lot A,56,17,97
+2024-12-31 14:00:00,Dwarka,Parking Lot A,42,1,84
+2024-12-31 15:00:00,Dwarka,Parking Lot A,39,0,80
+2024-12-31 16:00:00,Dwarka,Parking Lot A,51,10,90
+2024-12-31 17:00:00,Dwarka,Parking Lot A,71,28,114
+2024-12-31 18:00:00,Dwarka,Parking Lot A,87,44,127
+2024-12-31 19:00:00,Dwarka,Parking Lot A,90,45,128
+2024-12-31 20:00:00,Dwarka,Parking Lot A,75,35,116
+2024-12-31 21:00:00,Dwarka,Parking Lot A,50,11,92
+2024-12-31 22:00:00,Dwarka,Parking Lot A,24,0,63
+2024-12-31 23:00:00,Dwarka,Parking Lot A,3,0,45
+2025-01-01 00:00:00,Dwarka,Parking Lot A,0,0,33
+2025-01-01 01:00:00,Dwarka,Parking Lot A,0,0,28
+2025-01-01 02:00:00,Dwarka,Parking Lot A,0,0,25
+2025-01-01 03:00:00,Dwarka,Parking Lot A,0,0,23
+2025-01-01 04:00:00,Dwarka,Parking Lot A,0,0,33
+2025-01-01 05:00:00,Dwarka,Parking Lot A,3,0,42
+2025-01-01 06:00:00,Dwarka,Parking Lot A,18,0,57
+2025-01-01 07:00:00,Dwarka,Parking Lot A,37,0,76
+2025-01-01 08:00:00,Dwarka,Parking Lot A,55,13,96
+2025-01-01 09:00:00,Dwarka,Parking Lot A,71,27,109
+2025-01-01 10:00:00,Dwarka,Parking Lot A,80,40,122
+2025-01-01 11:00:00,Dwarka,Parking Lot A,79,41,121
+2025-01-01 12:00:00,Dwarka,Parking Lot A,68,29,109
+2025-01-01 13:00:00,Dwarka,Parking Lot A,50,14,91
+2025-01-01 14:00:00,Dwarka,Parking Lot A,36,0,76
+2025-01-01 15:00:00,Dwarka,Parking Lot A,33,0,75
+2025-01-01 16:00:00,Dwarka,Parking Lot A,45,5,85
+2025-01-01 17:00:00,Dwarka,Parking Lot A,66,24,107
+2025-01-01 18:00:00,Dwarka,Parking Lot A,82,40,126
+2025-01-01 19:00:00,Dwarka,Parking Lot A,85,44,125
+2025-01-01 20:00:00,Dwarka,Parking Lot A,71,31,112
+2025-01-01 21:00:00,Dwarka,Parking Lot A,46,7,89
+2025-01-01 22:00:00,Dwarka,Parking Lot A,19,0,64
+2025-01-01 23:00:00,Dwarka,Parking Lot A,0,0,38
+2025-01-02 00:00:00,Dwarka,Parking Lot A,0,0,28
+2025-01-02 01:00:00,Dwarka,Parking Lot A,0,0,23
+2025-01-02 02:00:00,Dwarka,Parking Lot A,0,0,22
+2025-01-02 03:00:00,Dwarka,Parking Lot A,0,0,19
+2025-01-02 04:00:00,Dwarka,Parking Lot A,0,0,31
+2025-01-02 05:00:00,Dwarka,Parking Lot A,0,0,40
+2025-01-02 06:00:00,Dwarka,Parking Lot A,17,0,57
+2025-01-02 07:00:00,Dwarka,Parking Lot A,35,0,78
+2025-01-02 08:00:00,Dwarka,Parking Lot A,54,11,96
+2025-01-02 09:00:00,Dwarka,Parking Lot A,69,27,108
+2025-01-02 10:00:00,Dwarka,Parking Lot A,79,39,122
+2025-01-02 11:00:00,Dwarka,Parking Lot A,78,37,116
+2025-01-02 12:00:00,Dwarka,Parking Lot A,66,26,108
+2025-01-02 13:00:00,Dwarka,Parking Lot A,49,8,87
+2025-01-02 14:00:00,Dwarka,Parking Lot A,34,0,74
+2025-01-02 15:00:00,Dwarka,Parking Lot A,32,0,74
+2025-01-02 16:00:00,Dwarka,Parking Lot A,44,3,89
+2025-01-02 17:00:00,Dwarka,Parking Lot A,64,27,104
+2025-01-02 18:00:00,Dwarka,Parking Lot A,81,39,121
+2025-01-02 19:00:00,Dwarka,Parking Lot A,83,43,129
+2025-01-02 20:00:00,Dwarka,Parking Lot A,69,29,107
+2025-01-02 21:00:00,Dwarka,Parking Lot A,44,3,86
+2025-01-02 22:00:00,Dwarka,Parking Lot A,17,0,62
+2025-01-02 23:00:00,Dwarka,Parking Lot A,0,0,38
+2025-01-03 00:00:00,Dwarka,Parking Lot A,0,0,25
+2025-01-03 01:00:00,Dwarka,Parking Lot A,0,0,22
+2025-01-03 02:00:00,Dwarka,Parking Lot A,0,0,17
+2025-01-03 03:00:00,Dwarka,Parking Lot A,0,0,21
+2025-01-03 04:00:00,Dwarka,Parking Lot A,0,0,26
+2025-01-03 05:00:00,Dwarka,Parking Lot A,0,0,41
+2025-01-03 06:00:00,Dwarka,Parking Lot A,14,0,53
+2025-01-03 07:00:00,Dwarka,Parking Lot A,33,0,77
+2025-01-03 08:00:00,Dwarka,Parking Lot A,52,15,95
+2025-01-03 09:00:00,Dwarka,Parking Lot A,68,27,109
+2025-01-03 10:00:00,Dwarka,Parking Lot A,78,38,117
+2025-01-03 11:00:00,Dwarka,Parking Lot A,77,37,117
+2025-01-03 12:00:00,Dwarka,Parking Lot A,66,28,108
+2025-01-03 13:00:00,Dwarka,Parking Lot A,50,11,92
+2025-01-03 14:00:00,Dwarka,Parking Lot A,36,0,77
+2025-01-03 15:00:00,Dwarka,Parking Lot A,34,0,75
+2025-01-03 16:00:00,Dwarka,Parking Lot A,47,3,88
+2025-01-03 17:00:00,Dwarka,Parking Lot A,68,26,111
+2025-01-03 18:00:00,Dwarka,Parking Lot A,85,45,124
+2025-01-03 19:00:00,Dwarka,Parking Lot A,89,47,129
+2025-01-03 20:00:00,Dwarka,Parking Lot A,76,32,118
+2025-01-03 21:00:00,Dwarka,Parking Lot A,52,11,91
+2025-01-03 22:00:00,Dwarka,Parking Lot A,26,0,68
+2025-01-03 23:00:00,Dwarka,Parking Lot A,7,0,50
+2025-01-04 00:00:00,Dwarka,Parking Lot A,0,0,39
+2025-01-04 01:00:00,Dwarka,Parking Lot A,0,0,33
+2025-01-04 02:00:00,Dwarka,Parking Lot A,0,0,36
+2025-01-04 03:00:00,Dwarka,Parking Lot A,0,0,34
+2025-01-04 04:00:00,Dwarka,Parking Lot A,2,0,41
+2025-01-04 05:00:00,Dwarka,Parking Lot A,15,0,56
+2025-01-04 06:00:00,Dwarka,Parking Lot A,32,0,72
+2025-01-04 07:00:00,Dwarka,Parking Lot A,52,9,95
+2025-01-04 08:00:00,Dwarka,Parking Lot A,71,32,114
+2025-01-04 09:00:00,Dwarka,Parking Lot A,88,48,130
+2025-01-04 10:00:00,Dwarka,Parking Lot A,99,61,142
+2025-01-04 11:00:00,Dwarka,Parking Lot A,99,61,139
+2025-01-04 12:00:00,Dwarka,Parking Lot A,89,45,132
+2025-01-04 13:00:00,Dwarka,Parking Lot A,72,31,112
+2025-01-04 14:00:00,Dwarka,Parking Lot A,59,17,98
+2025-01-04 15:00:00,Dwarka,Parking Lot A,57,16,97
+2025-01-04 16:00:00,Dwarka,Parking Lot A,70,27,111
+2025-01-04 17:00:00,Dwarka,Parking Lot A,91,50,133
+2025-01-04 18:00:00,Dwarka,Parking Lot A,108,67,149
+2025-01-04 19:00:00,Dwarka,Parking Lot A,111,74,152
+2025-01-04 20:00:00,Dwarka,Parking Lot A,98,60,139
+2025-01-04 21:00:00,Dwarka,Parking Lot A,73,32,115
+2025-01-04 22:00:00,Dwarka,Parking Lot A,47,6,92
+2025-01-04 23:00:00,Dwarka,Parking Lot A,27,0,68
+2025-01-05 00:00:00,Dwarka,Parking Lot A,15,0,58
+2025-01-05 01:00:00,Dwarka,Parking Lot A,9,0,47
+2025-01-05 02:00:00,Dwarka,Parking Lot A,7,0,49
+2025-01-05 03:00:00,Dwarka,Parking Lot A,9,0,48
+2025-01-05 04:00:00,Dwarka,Parking Lot A,16,0,57
+2025-01-05 05:00:00,Dwarka,Parking Lot A,27,0,68
+2025-01-05 06:00:00,Dwarka,Parking Lot A,43,3,83
+2025-01-05 07:00:00,Dwarka,Parking Lot A,61,20,101
+2025-01-05 08:00:00,Dwarka,Parking Lot A,79,39,119
+2025-01-05 09:00:00,Dwarka,Parking Lot A,94,52,135
+2025-01-05 10:00:00,Dwarka,Parking Lot A,103,63,146
+2025-01-05 11:00:00,Dwarka,Parking Lot A,102,58,139
+2025-01-05 12:00:00,Dwarka,Parking Lot A,89,49,130
+2025-01-05 13:00:00,Dwarka,Parking Lot A,71,30,115
+2025-01-05 14:00:00,Dwarka,Parking Lot A,56,14,95
+2025-01-05 15:00:00,Dwarka,Parking Lot A,53,10,92
+2025-01-05 16:00:00,Dwarka,Parking Lot A,64,24,106
+2025-01-05 17:00:00,Dwarka,Parking Lot A,83,42,126
+2025-01-05 18:00:00,Dwarka,Parking Lot A,99,58,141
+2025-01-05 19:00:00,Dwarka,Parking Lot A,101,62,140
+2025-01-05 20:00:00,Dwarka,Parking Lot A,86,47,131
+2025-01-05 21:00:00,Dwarka,Parking Lot A,60,18,104
+2025-01-05 22:00:00,Dwarka,Parking Lot A,33,0,75
+2025-01-05 23:00:00,Dwarka,Parking Lot A,12,0,53
+2025-01-06 00:00:00,Dwarka,Parking Lot A,0,0,40
+2025-01-06 01:00:00,Dwarka,Parking Lot A,0,0,34
+2025-01-06 02:00:00,Dwarka,Parking Lot A,0,0,33
+2025-01-06 03:00:00,Dwarka,Parking Lot A,0,0,31
+2025-01-06 04:00:00,Dwarka,Parking Lot A,0,0,37
+2025-01-06 05:00:00,Dwarka,Parking Lot A,9,0,50
+2025-01-06 06:00:00,Dwarka,Parking Lot A,25,0,63
+2025-01-06 07:00:00,Dwarka,Parking Lot A,43,3,82
+2025-01-06 08:00:00,Dwarka,Parking Lot A,61,18,100
+2025-01-06 09:00:00,Dwarka,Parking Lot A,76,39,119
+2025-01-06 10:00:00,Dwarka,Parking Lot A,85,45,129
+2025-01-06 11:00:00,Dwarka,Parking Lot A,84,43,125
+2025-01-06 12:00:00,Dwarka,Parking Lot A,72,29,113
+2025-01-06 13:00:00,Dwarka,Parking Lot A,55,9,95
+2025-01-06 14:00:00,Dwarka,Parking Lot A,40,0,83
+2025-01-06 15:00:00,Dwarka,Parking Lot A,38,0,80
+2025-01-06 16:00:00,Dwarka,Parking Lot A,50,10,88
+2025-01-06 17:00:00,Dwarka,Parking Lot A,70,28,112
+2025-01-06 18:00:00,Dwarka,Parking Lot A,86,44,125
+2025-01-06 19:00:00,Dwarka,Parking Lot A,89,50,127
+2025-01-06 20:00:00,Dwarka,Parking Lot A,75,34,116
+2025-01-06 21:00:00,Dwarka,Parking Lot A,50,8,90
+2025-01-06 22:00:00,Dwarka,Parking Lot A,23,0,63
+2025-01-06 23:00:00,Dwarka,Parking Lot A,3,0,45
+2024-12-31 00:00:00,Dwarka,Precinct Center,0,0,112
+2024-12-31 01:00:00,Dwarka,Precinct Center,0,0,86
+2024-12-31 02:00:00,Dwarka,Precinct Center,0,0,83
+2024-12-31 03:00:00,Dwarka,Precinct Center,0,0,101
+2024-12-31 04:00:00,Dwarka,Precinct Center,0,0,115
+2024-12-31 05:00:00,Dwarka,Precinct Center,25,0,155
+2024-12-31 06:00:00,Dwarka,Precinct Center,73,0,189
+2024-12-31 07:00:00,Dwarka,Precinct Center,128,1,245
+2024-12-31 08:00:00,Dwarka,Precinct Center,184,58,310
+2024-12-31 09:00:00,Dwarka,Precinct Center,231,110,364
+2024-12-31 10:00:00,Dwarka,Precinct Center,259,147,380
+2024-12-31 11:00:00,Dwarka,Precinct Center,255,130,374
+2024-12-31 12:00:00,Dwarka,Precinct Center,220,100,344
+2024-12-31 13:00:00,Dwarka,Precinct Center,167,50,285
+2024-12-31 14:00:00,Dwarka,Precinct Center,124,0,244
+2024-12-31 15:00:00,Dwarka,Precinct Center,117,0,240
+2024-12-31 16:00:00,Dwarka,Precinct Center,153,30,278
+2024-12-31 17:00:00,Dwarka,Precinct Center,213,83,337
+2024-12-31 18:00:00,Dwarka,Precinct Center,261,137,392
+2024-12-31 19:00:00,Dwarka,Precinct Center,267,146,398
+2024-12-31 20:00:00,Dwarka,Precinct Center,225,99,357
+2024-12-31 21:00:00,Dwarka,Precinct Center,149,29,276
+2024-12-31 22:00:00,Dwarka,Precinct Center,70,0,200
+2024-12-31 23:00:00,Dwarka,Precinct Center,8,0,141
+2025-01-01 00:00:00,Dwarka,Precinct Center,0,0,85
+2025-01-01 01:00:00,Dwarka,Precinct Center,0,0,70
+2025-01-01 02:00:00,Dwarka,Precinct Center,0,0,73
+2025-01-01 03:00:00,Dwarka,Precinct Center,0,0,88
+2025-01-01 04:00:00,Dwarka,Precinct Center,0,0,91
+2025-01-01 05:00:00,Dwarka,Precinct Center,7,0,128
+2025-01-01 06:00:00,Dwarka,Precinct Center,54,0,177
+2025-01-01 07:00:00,Dwarka,Precinct Center,109,0,233
+2025-01-01 08:00:00,Dwarka,Precinct Center,165,41,280
+2025-01-01 09:00:00,Dwarka,Precinct Center,212,93,346
+2025-01-01 10:00:00,Dwarka,Precinct Center,239,120,375
+2025-01-01 11:00:00,Dwarka,Precinct Center,236,123,352
+2025-01-01 12:00:00,Dwarka,Precinct Center,201,85,320
+2025-01-01 13:00:00,Dwarka,Precinct Center,148,35,278
+2025-01-01 14:00:00,Dwarka,Precinct Center,105,0,234
+2025-01-01 15:00:00,Dwarka,Precinct Center,99,0,219
+2025-01-01 16:00:00,Dwarka,Precinct Center,135,1,256
+2025-01-01 17:00:00,Dwarka,Precinct Center,196,75,319
+2025-01-01 18:00:00,Dwarka,Precinct Center,245,127,377
+2025-01-01 19:00:00,Dwarka,Precinct Center,252,134,381
+2025-01-01 20:00:00,Dwarka,Precinct Center,210,82,334
+2025-01-01 21:00:00,Dwarka,Precinct Center,136,23,252
+2025-01-01 22:00:00,Dwarka,Precinct Center,57,0,180
+2025-01-01 23:00:00,Dwarka,Precinct Center,0,0,113
+2025-01-02 00:00:00,Dwarka,Precinct Center,0,0,85
+2025-01-02 01:00:00,Dwarka,Precinct Center,0,0,68
+2025-01-02 02:00:00,Dwarka,Precinct Center,0,0,64
+2025-01-02 03:00:00,Dwarka,Precinct Center,0,0,64
+2025-01-02 04:00:00,Dwarka,Precinct Center,0,0,86
+2025-01-02 05:00:00,Dwarka,Precinct Center,0,0,129
+2025-01-02 06:00:00,Dwarka,Precinct Center,48,0,166
+2025-01-02 07:00:00,Dwarka,Precinct Center,104,0,222
+2025-01-02 08:00:00,Dwarka,Precinct Center,160,31,286
+2025-01-02 09:00:00,Dwarka,Precinct Center,207,83,329
+2025-01-02 10:00:00,Dwarka,Precinct Center,235,112,364
+2025-01-02 11:00:00,Dwarka,Precinct Center,232,111,353
+2025-01-02 12:00:00,Dwarka,Precinct Center,197,82,333
+2025-01-02 13:00:00,Dwarka,Precinct Center,144,31,263
+2025-01-02 14:00:00,Dwarka,Precinct Center,101,0,231
+2025-01-02 15:00:00,Dwarka,Precinct Center,95,0,221
+2025-01-02 16:00:00,Dwarka,Precinct Center,131,21,265
+2025-01-02 17:00:00,Dwarka,Precinct Center,191,67,317
+2025-01-02 18:00:00,Dwarka,Precinct Center,240,121,361
+2025-01-02 19:00:00,Dwarka,Precinct Center,247,122,371
+2025-01-02 20:00:00,Dwarka,Precinct Center,205,82,326
+2025-01-02 21:00:00,Dwarka,Precinct Center,130,19,251
+2025-01-02 22:00:00,Dwarka,Precinct Center,51,0,179
+2025-01-02 23:00:00,Dwarka,Precinct Center,0,0,121
+2025-01-03 00:00:00,Dwarka,Precinct Center,0,0,69
+2025-01-03 01:00:00,Dwarka,Precinct Center,0,0,48
+2025-01-03 02:00:00,Dwarka,Precinct Center,0,0,52
+2025-01-03 03:00:00,Dwarka,Precinct Center,0,0,58
+2025-01-03 04:00:00,Dwarka,Precinct Center,0,0,78
+2025-01-03 05:00:00,Dwarka,Precinct Center,0,0,115
+2025-01-03 06:00:00,Dwarka,Precinct Center,43,0,164
+2025-01-03 07:00:00,Dwarka,Precinct Center,99,0,223
+2025-01-03 08:00:00,Dwarka,Precinct Center,156,34,268
+2025-01-03 09:00:00,Dwarka,Precinct Center,204,68,326
+2025-01-03 10:00:00,Dwarka,Precinct Center,233,116,362
+2025-01-03 11:00:00,Dwarka,Precinct Center,231,113,358
+2025-01-03 12:00:00,Dwarka,Precinct Center,198,82,327
+2025-01-03 13:00:00,Dwarka,Precinct Center,147,22,269
+2025-01-03 14:00:00,Dwarka,Precinct Center,106,0,231
+2025-01-03 15:00:00,Dwarka,Precinct Center,102,0,213
+2025-01-03 16:00:00,Dwarka,Precinct Center,140,21,270
+2025-01-03 17:00:00,Dwarka,Precinct Center,203,79,335
+2025-01-03 18:00:00,Dwarka,Precinct Center,255,136,381
+2025-01-03 19:00:00,Dwarka,Precinct Center,265,141,386
+2025-01-03 20:00:00,Dwarka,Precinct Center,225,105,350
+2025-01-03 21:00:00,Dwarka,Precinct Center,154,22,265
+2025-01-03 22:00:00,Dwarka,Precinct Center,78,0,207
+2025-01-03 23:00:00,Dwarka,Precinct Center,20,0,143
+2025-01-04 00:00:00,Dwarka,Precinct Center,0,0,106
+2025-01-04 01:00:00,Dwarka,Precinct Center,0,0,94
+2025-01-04 02:00:00,Dwarka,Precinct Center,0,0,90
+2025-01-04 03:00:00,Dwarka,Precinct Center,0,0,104
+2025-01-04 04:00:00,Dwarka,Precinct Center,5,0,127
+2025-01-04 05:00:00,Dwarka,Precinct Center,43,0,178
+2025-01-04 06:00:00,Dwarka,Precinct Center,95,0,225
+2025-01-04 07:00:00,Dwarka,Precinct Center,154,31,274
+2025-01-04 08:00:00,Dwarka,Precinct Center,213,92,336
+2025-01-04 09:00:00,Dwarka,Precinct Center,264,137,390
+2025-01-04 10:00:00,Dwarka,Precinct Center,295,171,428
+2025-01-04 11:00:00,Dwarka,Precinct Center,295,182,409
+2025-01-04 12:00:00,Dwarka,Precinct Center,263,139,383
+2025-01-04 13:00:00,Dwarka,Precinct Center,213,94,327
+2025-01-04 14:00:00,Dwarka,Precinct Center,173,48,298
+2025-01-04 15:00:00,Dwarka,Precinct Center,169,46,291
+2025-01-04 16:00:00,Dwarka,Precinct Center,208,82,329
+2025-01-04 17:00:00,Dwarka,Precinct Center,271,144,393
+2025-01-04 18:00:00,Dwarka,Precinct Center,322,200,453
+2025-01-04 19:00:00,Dwarka,Precinct Center,330,200,449
+2025-01-04 20:00:00,Dwarka,Precinct Center,289,157,420
+2025-01-04 21:00:00,Dwarka,Precinct Center,216,98,335
+2025-01-04 22:00:00,Dwarka,Precinct Center,138,18,258
+2025-01-04 23:00:00,Dwarka,Precinct Center,78,0,208
+2025-01-05 00:00:00,Dwarka,Precinct Center,41,0,162
+2025-01-05 01:00:00,Dwarka,Precinct Center,24,0,151
+2025-01-05 02:00:00,Dwarka,Precinct Center,19,0,151
+2025-01-05 03:00:00,Dwarka,Precinct Center,25,0,143
+2025-01-05 04:00:00,Dwarka,Precinct Center,45,0,171
+2025-01-05 05:00:00,Dwarka,Precinct Center,79,0,203
+2025-01-05 06:00:00,Dwarka,Precinct Center,126,10,249
+2025-01-05 07:00:00,Dwarka,Precinct Center,180,70,306
+2025-01-05 08:00:00,Dwarka,Precinct Center,235,111,351
+2025-01-05 09:00:00,Dwarka,Precinct Center,281,165,405
+2025-01-05 10:00:00,Dwarka,Precinct Center,306,177,432
+2025-01-05 11:00:00,Dwarka,Precinct Center,301,172,426
+2025-01-05 12:00:00,Dwarka,Precinct Center,264,149,385
+2025-01-05 13:00:00,Dwarka,Precinct Center,210,82,324
+2025-01-05 14:00:00,Dwarka,Precinct Center,165,48,289
+2025-01-05 15:00:00,Dwarka,Precinct Center,156,31,277
+2025-01-05 16:00:00,Dwarka,Precinct Center,190,63,308
+2025-01-05 17:00:00,Dwarka,Precinct Center,248,130,378
+2025-01-05 18:00:00,Dwarka,Precinct Center,295,176,420
+2025-01-05 19:00:00,Dwarka,Precinct Center,300,185,420
+2025-01-05 20:00:00,Dwarka,Precinct Center,255,124,385
+2025-01-05 21:00:00,Dwarka,Precinct Center,178,46,298
+2025-01-05 22:00:00,Dwarka,Precinct Center,97,0,224
+2025-01-05 23:00:00,Dwarka,Precinct Center,34,0,160
+2025-01-06 00:00:00,Dwarka,Precinct Center,0,0,124
+2025-01-06 01:00:00,Dwarka,Precinct Center,0,0,99
+2025-01-06 02:00:00,Dwarka,Precinct Center,0,0,94
+2025-01-06 03:00:00,Dwarka,Precinct Center,0,0,102
+2025-01-06 04:00:00,Dwarka,Precinct Center,0,0,116
+2025-01-06 05:00:00,Dwarka,Precinct Center,26,0,151
+2025-01-06 06:00:00,Dwarka,Precinct Center,72,0,198
+2025-01-06 07:00:00,Dwarka,Precinct Center,126,2,253
+2025-01-06 08:00:00,Dwarka,Precinct Center,181,57,304
+2025-01-06 09:00:00,Dwarka,Precinct Center,228,103,349
+2025-01-06 10:00:00,Dwarka,Precinct Center,254,135,373
+2025-01-06 11:00:00,Dwarka,Precinct Center,251,118,372
+2025-01-06 12:00:00,Dwarka,Precinct Center,215,96,340
+2025-01-06 13:00:00,Dwarka,Precinct Center,162,37,282
+2025-01-06 14:00:00,Dwarka,Precinct Center,119,0,246
+2025-01-06 15:00:00,Dwarka,Precinct Center,112,0,225
+2025-01-06 16:00:00,Dwarka,Precinct Center,148,25,263
+2025-01-06 17:00:00,Dwarka,Precinct Center,209,87,337
+2025-01-06 18:00:00,Dwarka,Precinct Center,258,136,390
+2025-01-06 19:00:00,Dwarka,Precinct Center,265,143,392
+2025-01-06 20:00:00,Dwarka,Precinct Center,223,99,349
+2025-01-06 21:00:00,Dwarka,Precinct Center,148,22,270
+2025-01-06 22:00:00,Dwarka,Precinct Center,70,0,189
+2025-01-06 23:00:00,Dwarka,Precinct Center,9,0,132

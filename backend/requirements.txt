@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pandas
+numpy
+prophet
+torch
+pytorch-forecasting
+scikit-learn
+pydantic
+python-multipart
