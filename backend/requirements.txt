@@ -8,3 +8,4 @@ pytorch-forecasting
 scikit-learn
 pydantic
 python-multipart
+joblib
