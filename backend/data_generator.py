@@ -122,7 +122,7 @@ def generate_synthetic_data(start_date, days=365):
 
 if __name__ == "__main__":
     print("Generating synthetic data...")
-    df = generate_synthetic_data("2025-12-07", days=365)
+    df = generate_synthetic_data("2025-01-01", days=365)
     output_path = "synthetic_crowd_data.csv"
     df.to_csv(output_path, index=False)
     print(f"Data generated at {output_path}. Total rows: {len(df)}")

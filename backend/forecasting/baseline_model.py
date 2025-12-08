@@ -46,17 +46,27 @@ class CrowdForecaster:
             
         self.save_models()
 
-    def predict(self, site_id, node_id, hours=24):
+    def predict(self, site_id, node_id, date=None, hours=24):
         model_key = f"{site_id}_{node_id}"
         if model_key not in self.models:
             raise ValueError(f"No model found for {model_key}")
         
         m = self.models[model_key]
-        future = m.make_future_dataframe(periods=hours, freq='H')
-        forecast = m.predict(future)
         
-        # Return relevant columns
-        return forecast[['ds', 'yhat', 'yhat_lower', 'yhat_upper']].tail(hours)
+        if date:
+            # Predict for a specific date (00:00 to 23:00)
+            # Ensure date is in datetime format
+            start_dt = pd.to_datetime(date).replace(hour=0, minute=0, second=0, microsecond=0)
+            future_dates = pd.date_range(start=start_dt, periods=24, freq='H')
+            future = pd.DataFrame({'ds': future_dates})
+            forecast = m.predict(future)
+            return forecast[['ds', 'yhat', 'yhat_lower', 'yhat_upper']]
+        else:
+            future = m.make_future_dataframe(periods=hours, freq='H')
+            forecast = m.predict(future)
+            
+            # Return relevant columns
+            return forecast[['ds', 'yhat', 'yhat_lower', 'yhat_upper']].tail(hours)
 
     def save_models(self):
         joblib.dump(self.models, os.path.join(MODEL_DIR, "prophet_models.pkl"))
