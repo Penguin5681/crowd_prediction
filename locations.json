@@ -1,0 +1,177 @@
+{
+  "count": 43,
+  "locations": [
+    {
+      "site_id": "akshardham-temple",
+      "node_id": "Exhibition Hall 1"
+    },
+    {
+      "site_id": "akshardham-temple",
+      "node_id": "Exhibition Hall 2"
+    },
+    {
+      "site_id": "akshardham-temple",
+      "node_id": "Food Court"
+    },
+    {
+      "site_id": "akshardham-temple",
+      "node_id": "Main Monument Entry"
+    },
+    {
+      "site_id": "akshardham-temple",
+      "node_id": "Parking"
+    },
+    {
+      "site_id": "akshardham-temple",
+      "node_id": "Water Show Arena"
+    },
+    {
+      "site_id": "ambaji-temple",
+      "node_id": "Gabbar Parvat Entry"
+    },
+    {
+      "site_id": "ambaji-temple",
+      "node_id": "Parking Complex"
+    },
+    {
+      "site_id": "ambaji-temple",
+      "node_id": "Shakti Dwar"
+    },
+    {
+      "site_id": "ambaji-temple",
+      "node_id": "Temple Square"
+    },
+    {
+      "site_id": "bhadkeshwar-mahadev-temple",
+      "node_id": "Causeway Entry"
+    },
+    {
+      "site_id": "bhadkeshwar-mahadev-temple",
+      "node_id": "Sunset Point"
+    },
+    {
+      "site_id": "bhadkeshwar-mahadev-temple",
+      "node_id": "Temple Platform"
+    },
+    {
+      "site_id": "dwarkadhish-temple",
+      "node_id": "Gomti Ghat"
+    },
+    {
+      "site_id": "dwarkadhish-temple",
+      "node_id": "Moksha Dwar (Entry)"
+    },
+    {
+      "site_id": "dwarkadhish-temple",
+      "node_id": "Parking Area"
+    },
+    {
+      "site_id": "dwarkadhish-temple",
+      "node_id": "Sudama Setu"
+    },
+    {
+      "site_id": "dwarkadhish-temple",
+      "node_id": "Swarga Dwar (Exit)"
+    },
+    {
+      "site_id": "hathee-singh-jain-temple",
+      "node_id": "Dharamshala Gate"
+    },
+    {
+      "site_id": "hathee-singh-jain-temple",
+      "node_id": "Main Entrance"
+    },
+    {
+      "site_id": "hathee-singh-jain-temple",
+      "node_id": "Main Shrine"
+    },
+    {
+      "site_id": "hathee-singh-jain-temple",
+      "node_id": "Parking"
+    },
+    {
+      "site_id": "nageshwar-jyotirlinga",
+      "node_id": "Darshan Queue"
+    },
+    {
+      "site_id": "nageshwar-jyotirlinga",
+      "node_id": "Main Entrance"
+    },
+    {
+      "site_id": "nageshwar-jyotirlinga",
+      "node_id": "Parking"
+    },
+    {
+      "site_id": "nageshwar-jyotirlinga",
+      "node_id": "Shiv Statue View Point"
+    },
+    {
+      "site_id": "rukmini-devi-temple",
+      "node_id": "Main Entrance"
+    },
+    {
+      "site_id": "rukmini-devi-temple",
+      "node_id": "Parking"
+    },
+    {
+      "site_id": "rukmini-devi-temple",
+      "node_id": "Sanctum Sanctorum"
+    },
+    {
+      "site_id": "shri-swaminarayan-mandir",
+      "node_id": "Haveli Entry"
+    },
+    {
+      "site_id": "shri-swaminarayan-mandir",
+      "node_id": "Heritage Walkway"
+    },
+    {
+      "site_id": "shri-swaminarayan-mandir",
+      "node_id": "Main Gate"
+    },
+    {
+      "site_id": "shri-swaminarayan-mandir",
+      "node_id": "Shoe House"
+    },
+    {
+      "site_id": "somnath-temple",
+      "node_id": "Cloak Room Queue"
+    },
+    {
+      "site_id": "somnath-temple",
+      "node_id": "Main Gate (Digvijay Dwar)"
+    },
+    {
+      "site_id": "somnath-temple",
+      "node_id": "Parking Lot A"
+    },
+    {
+      "site_id": "somnath-temple",
+      "node_id": "Sea View Walkway"
+    },
+    {
+      "site_id": "somnath-temple",
+      "node_id": "Temple Plaza"
+    },
+    {
+      "site_id": "sun-temple",
+      "node_id": "Main Hall (Sabha Mandap)"
+    },
+    {
+      "site_id": "sun-temple",
+      "node_id": "Museum Entry"
+    },
+    {
+      "site_id": "sun-temple",
+      "node_id": "Parking"
+    },
+    {
+      "site_id": "sun-temple",
+      "node_id": "Surya Kund"
+    },
+    {
+      "site_id": "sun-temple",
+      "node_id": "Ticket Counter"
+    }
+  ]
+}
