@@ -3,7 +3,7 @@
 This API provides crowd forecasting services for religious heritage sites. It uses machine learning models (Prophet) to predict visitor numbers based on historical data, seasonality, and events.
 
 ## Base URL
-`http://localhost:8000`
+`http://localhost:3002`
 
 ## Endpoints
 
@@ -23,15 +23,15 @@ This API provides crowd forecasting services for religious heritage sites. It us
 - **Response**:
   ```json
   {
-    "count": 3,
+    "count": 10,
     "locations": [
       {
-        "site_id": "Somnath",
-        "node_id": "Main Gate"
+        "site_id": "somnath-temple",
+        "node_id": "Main Gate (Digvijay Dwar)"
       },
       {
-        "site_id": "Dwarka",
-        "node_id": "North Gate"
+        "site_id": "dwarkadhish-temple",
+        "node_id": "Moksha Dwar (Entry)"
       },
       ...
     ]
@@ -42,16 +42,16 @@ This API provides crowd forecasting services for religious heritage sites. It us
 **GET** `/predict/slots`
 - **Description**: Returns crowd predictions aggregated into specific 2-hour time slots (e.g., 06:00 AM - 08:00 AM).
 - **Parameters**:
-  - `site_id` (required): The ID of the site (e.g., `Somnath`).
-  - `node_id` (required): The specific location node (e.g., `Main Gate`).
+  - `site_id` (required): The ID of the site (e.g., `somnath-temple`).
+  - `node_id` (required): The specific location node (e.g., `Main Gate (Digvijay Dwar)`).
   - `date` (optional): The date to predict for in `YYYY-MM-DD` format. If omitted, predicts for the next 24 hours.
 - **Example Request**:
-  `GET /predict/slots?site_id=Somnath&node_id=Main%20Gate&date=2025-12-25`
+  `GET /predict/slots?site_id=somnath-temple&node_id=Main%20Gate%20(Digvijay%20Dwar)&date=2025-12-25`
 - **Response**:
   ```json
   {
-    "site_id": "Somnath",
-    "node_id": "Main Gate",
+    "site_id": "somnath-temple",
+    "node_id": "Main Gate (Digvijay Dwar)",
     "date": "2025-12-25",
     "slots": {
       "06:00 AM - 08:00 AM": 450,
@@ -72,12 +72,12 @@ This API provides crowd forecasting services for religious heritage sites. It us
   - `node_id` (required): The specific location node.
   - `date` (optional): The date to predict for in `YYYY-MM-DD` format.
 - **Example Request**:
-  `GET /predict/hourly?site_id=Somnath&node_id=Main%20Gate`
+  `GET /predict/hourly?site_id=somnath-temple&node_id=Main%20Gate%20(Digvijay%20Dwar)`
 - **Response**:
   ```json
   {
-    "site_id": "Somnath",
-    "node_id": "Main Gate",
+    "site_id": "somnath-temple",
+    "node_id": "Main Gate (Digvijay Dwar)",
     "count": 24,
     "predictions": [
       {
